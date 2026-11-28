@@ -87,7 +87,48 @@
     },
     {
       "topic": "Domovoy",
-      "hint": "A Slavic domestic spirit thoroughly chronicled in 19th-century ethnographic records by researchers like Alexander Afanasyev, acting as a shadowy, poltergeist-like presence when household customs are violated."
+      "hint": "A Slavic domestic spirit thoroughly chronicled in 19th-century ethnographic records by researchers like Alexander Afanasyev, acting as a shadowy, poltergeist-like presence when household customs are violated.",
+      "status": "rejected"
+    },
+    {
+      "topic": "Aoandon (The Blue Lantern Ghost)",
+      "hint": "Documented in Toriyama Sekien's 1779 compendium, this spirit is said to materialize once the final candle is extinguished during the Edo-period parlor game of telling one hundred ghost stories."
+    },
+    {
+      "topic": "Betobeto-san (The Footstep Yokai)",
+      "hint": "Documented in oral traditions from Nara Prefecture, this invisible entity matches the footsteps of nocturnal travelers until they step aside and politely invite it to pass."
+    },
+    {
+      "topic": "Mokumokuren (Eyes in the Screen)",
+      "hint": "Originating in Toriyama Sekien's 1781 yokai scroll, this non-violent haunting manifests as countless staring eyes opening within the holes of neglected paper sliding doors."
+    },
+    {
+      "topic": "Jinmenken (The Human-Faced Dog)",
+      "hint": "Widely documented across Japanese newspapers and folkloric studies in 1989 and 1990, this modern urban legend centers on eerie canine creatures possessing human faces that tell passersby to leave them alone."
+    },
+    {
+      "topic": "Umi-bozu (The Sea Monk)",
+      "hint": "Recorded in Edo-period texts like the 1795 'Tankai', this colossal, shadow-like sea phantom rises from calm ocean waters to question sailors or demand bottomless barrels."
+    },
+    {
+      "topic": "Akaname (The Filth Licker)",
+      "hint": "First cataloged in Sekien's 1776 'Gazu Hyakki Yagyo', this goblin-like creature stealthily enters old, uncleaned bathhouses at night solely to lick away soap scum and grime."
+    },
+    {
+      "topic": "Kawauso (The Shape-shifting Otter)",
+      "hint": "Documented in classic Edo-period folklore compilations, these trickster spirits disguise themselves as human townspeople wearing woven hats to buy sake and confuse nighttime travelers."
+    },
+    {
+      "topic": "The Dullahan",
+      "hint": "Documented in Thomas Crofton Croker's 1825 collection of Irish folklore, this headless equestrian carries its own grinning head aloft like a lantern to signal the arrival of the supernatural."
+    },
+    {
+      "topic": "Jiangshi (The Hopping Corpse)",
+      "hint": "Extensively cataloged in Qing-dynasty scholarly works such as Ji Yun's 'Notes of the Thatched Cottage of Close Reading', this creature moves by hopping due to rigor mortis and seeks out human life energy."
+    },
+    {
+      "topic": "Black Shuck",
+      "hint": "Formally recorded in Abraham Fleming's 1577 parish account 'A Strange and Terrible Wonder', this phantom black hound is a staple of East Anglian folklore that stalks foggy rural crossroads."
     }
   ]
 }

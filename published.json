@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 554,
+    "views": 555,
     "likes": 13,
     "comments": 0
   },
@@ -75,7 +75,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 52,
+    "views": 54,
     "likes": 5,
     "comments": 0
   },
@@ -169,7 +169,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 155,
+    "views": 157,
     "likes": 8,
     "comments": 0
   },
@@ -202,7 +202,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 903,
+    "views": 904,
     "likes": 27,
     "comments": 2
   },
@@ -233,7 +233,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 410,
+    "views": 409,
     "likes": 17,
     "comments": 0
   },
@@ -324,7 +324,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 453,
+    "views": 455,
     "likes": 13,
     "comments": 0
   },
@@ -353,7 +353,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 1286,
+    "views": 1288,
     "likes": 21,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 65,
+    "views": 66,
     "likes": 2,
     "comments": 0
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 253,
+    "views": 254,
     "likes": 11,
     "comments": 0
   },
@@ -473,7 +473,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 97,
+    "views": 99,
     "likes": 6,
     "comments": 0
   },
@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 145,
+    "views": 149,
     "likes": 4,
     "comments": 0
   },
@@ -535,7 +535,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 144,
+    "views": 150,
     "likes": 3,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 161,
+    "views": 180,
     "likes": 6,
     "comments": 0
   },
@@ -597,8 +597,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 93,
-    "likes": 4,
+    "views": 103,
+    "likes": 6,
     "comments": 0
   },
   {
@@ -628,6 +628,37 @@
       "forest",
       "forest",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 7,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-11-28",
+    "published_at": "2026-11-28T22:16+00:00",
+    "topic": "Aoandon (The Blue Lantern Ghost)",
+    "title": "The Terrifying Legend of Aoandon | The Blue Lantern Ghost #Shorts",
+    "file": "2026-11-28-aoandon-the-blue-lantern-ghost.mp4",
+    "youtube_id": "aR2FhA4ca08",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 67.5,
+    "hook": "Would you dare sit in the dark and tell ninety-nine ghost stories?",
+    "arts": [
+      "eyes",
+      "shrine",
+      "girl",
+      "forest",
+      "shrine",
+      "mask",
+      "street_figure",
+      "eyes",
+      "forest",
+      "street_figure",
+      "shrine"
     ],
     "privacy": "public"
   }
