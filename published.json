@@ -75,7 +75,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 54,
+    "views": 55,
     "likes": 5,
     "comments": 0
   },
@@ -105,7 +105,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 73,
+    "views": 74,
     "likes": 7,
     "comments": 0
   },
@@ -169,7 +169,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 157,
+    "views": 159,
     "likes": 8,
     "comments": 0
   },
@@ -233,7 +233,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 409,
+    "views": 410,
     "likes": 17,
     "comments": 0
   },
@@ -384,7 +384,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 384,
+    "views": 385,
     "likes": 5,
     "comments": 0
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 254,
+    "views": 257,
     "likes": 11,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 181,
+    "views": 183,
     "likes": 5,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 7,
+    "views": 10,
     "likes": 1,
     "comments": 0
   },
@@ -661,8 +661,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 64,
-    "likes": 2,
+    "views": 88,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -692,6 +692,37 @@
       "street",
       "street",
       "street"
+    ],
+    "privacy": "public",
+    "views": 65,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-11-29",
+    "published_at": "2026-11-29T22:09+00:00",
+    "topic": "Mokumokuren (Eyes in the Screen)",
+    "title": "The Terrifying Japanese Legend of Mokumokuren | Eyes in the Screen #Shorts #Shorts",
+    "file": "2026-11-29-mokumokuren-eyes-in-the-screen.mp4",
+    "youtube_id": "fA7kdDuTD1U",
+    "voice": "am_onyx",
+    "hook_style": "mystery",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 71.1,
+    "hook": "You wake inside an abandoned house, feeling a hundred cold gazes watching your every breath.",
+    "arts": [
+      "eyes",
+      "shrine",
+      "eyes",
+      "corridor",
+      "forest",
+      "corridor_figure",
+      "corridor",
+      "eyes",
+      "eyes",
+      "shrine",
+      "eyes"
     ],
     "privacy": "public"
   }
