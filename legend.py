@@ -518,6 +518,11 @@ def sfx_creak():
 SFX = {"knock": sfx_knock, "sting": sfx_sting, "whisper": sfx_whisper, "creak": sfx_creak, "boom": lambda: MR.sfx_boom()}
 
 
+# Sound switches (owner feedback 2026-11-28): the scene-change swoosh and the three knock clicks covered the narration, so they are off.
+WHOOSH_GAIN = 0.0     # swoosh/wipe at every scene change (was 0.14)
+KNOCK_GAIN = 0.0      # the three knock/click sounds (was 0.9); the camera still gives a small visual kick
+
+
 def build_mix(wavs, infos, work, scenes, no_music, no_sfx, music=None):
     voice = np.concatenate([MR.read_wav(w) for w in wavs])
     total = len(voice) / SR
@@ -543,14 +548,15 @@ def build_mix(wavs, infos, work, scenes, no_music, no_sfx, music=None):
         cache = {}
         st = 0.0
         for i, (sc, inf) in enumerate(zip(scenes, infos)):
-            if i > 0:
-                MR.add(mix, wh * .14, st - .05)
+            if i > 0 and WHOOSH_GAIN > 0:
+                MR.add(mix, wh * WHOOSH_GAIN, st - .05)
             for item in (sc.get("sfx") or []):
                 name, off = (item if isinstance(item, (list, tuple)) else (item, None))
+                if name == "knock" and KNOCK_GAIN <= 0: continue
                 snd = cache.setdefault(name, SFX[name]())
                 if name == "knock":
                     for tk in (sc.get("knocks") or [.3, .95, 1.6]):
-                        MR.add(mix, snd * .9, st + tk)
+                        MR.add(mix, snd * KNOCK_GAIN, st + tk)
                 else:
                     MR.add(mix, snd * {"sting": .75, "whisper": .55, "creak": .5, "boom": .6}.get(name, .6), st + (off if off is not None else .1))
             st += inf["dur"]
@@ -574,7 +580,7 @@ def run(a, spec):
     default_voice = a.voice or spec.get("voice_" + engine) or defaults.get(engine, "")
     voices = {} if a.voice else dict(spec.get("voices", {}))
     font = MR.font_path("anton", a.font)
-    key = hashlib.md5((json.dumps(spec, sort_keys=True) + f"{engine}{a.voice}{speed}{a.rate}{a.music}{a.no_music}{a.no_sfx}{a.images}{a.imagegen}L1").encode()).hexdigest()[:10]
+    key = hashlib.md5((json.dumps(spec, sort_keys=True) + f"{engine}{a.voice}{speed}{a.rate}{a.music}{a.no_music}{a.no_sfx}{a.images}{a.imagegen}L2").encode()).hexdigest()[:10]
     work = Path(a.work) if a.work else HERE / ".work" / key
     work.mkdir(parents=True, exist_ok=True)
     print("› audio…", flush=True)
