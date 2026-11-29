@@ -202,7 +202,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 904,
+    "views": 905,
     "likes": 27,
     "comments": 2
   },
@@ -384,7 +384,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 383,
+    "views": 384,
     "likes": 5,
     "comments": 0
   },
@@ -566,8 +566,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 180,
-    "likes": 6,
+    "views": 181,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -659,6 +659,39 @@
       "forest",
       "street_figure",
       "shrine"
+    ],
+    "privacy": "public",
+    "views": 64,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-11-29",
+    "published_at": "2026-11-29T03:02+00:00",
+    "topic": "Betobeto-san (The Footstep Yokai)",
+    "title": "The Footstep Yokai: The Legend of Betobeto-san | Folklore #Shorts #Shorts",
+    "file": "2026-11-29-betobeto-san-the-footstep-yokai.mp4",
+    "youtube_id": "PlNPnkpZ1Fg",
+    "voice": "bm_george",
+    "hook_style": "mystery",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 81.6,
+    "hook": "When walking alone on a dark night road, you might hear extra footsteps matching yours.",
+    "arts": [
+      "street",
+      "street_figure",
+      "street",
+      "forest",
+      "forest",
+      "street_figure",
+      "forest",
+      "street",
+      "street_figure",
+      "forest",
+      "street",
+      "street",
+      "street"
     ],
     "privacy": "public"
   }
