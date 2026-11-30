@@ -105,7 +105,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 74,
+    "views": 76,
     "likes": 7,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 10,
+    "views": 11,
     "likes": 1,
     "comments": 0
   },
@@ -661,8 +661,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 88,
-    "likes": 1,
+    "views": 93,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -694,8 +694,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 65,
-    "likes": 1,
+    "views": 67,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -723,6 +723,37 @@
       "eyes",
       "shrine",
       "eyes"
+    ],
+    "privacy": "public",
+    "views": 102,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-11-30",
+    "published_at": "2026-11-30T03:25+00:00",
+    "topic": "Jinmenken (The Human-Faced Dog)",
+    "title": "The Creepy Legend of Jinmenken: Japan's Human-Faced Dog #Shorts",
+    "file": "2026-11-30-jinmenken-the-human-faced-dog.mp4",
+    "youtube_id": "y_juC3ihkYQ",
+    "voice": "am_onyx",
+    "hook_style": "question",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 70.2,
+    "hook": "Have you ever seen something on a late-night road that shouldn't exist?",
+    "arts": [
+      "street",
+      "street_figure",
+      "street",
+      "street_figure",
+      "eyes",
+      "street_figure",
+      "street",
+      "street_figure",
+      "eyes",
+      "street",
+      "street"
     ],
     "privacy": "public"
   }
