@@ -1,1 +1,32 @@
-{}
+{
+  "updated": "2026-11-30",
+  "based_on_videos": 20,
+  "guidance": "Focus on high-tension hooks using strong mystery or bold claims in the first 3 seconds to freeze scrolling. Keep scripts under 60 seconds (short format), aiming for 50-55 seconds total duration. Prioritize interactive urban legends, ritual games, and disturbing modern folklore over slow ancient myths. Use direct, immersive second-person narration ('you wake up...', 'some say you should never...'). Keep the tone atmospheric, eerie, and fast-paced with an immediate payoff.",
+  "voice_weights": {
+    "am_onyx": 0.45,
+    "bm_george": 0.55
+  },
+  "hook_weights": {
+    "question": 0.25,
+    "warning": 0.17,
+    "claim": 0.28,
+    "mystery": 0.3
+  },
+  "length_weights": {
+    "short": 0.45,
+    "medium": 0.35,
+    "long": 0.2
+  },
+  "topic_priorities": [
+    "urban ritual games",
+    "internet legends",
+    "body horror yokai",
+    "modern creepy encounters"
+  ],
+  "previous": {
+    "guidance": null,
+    "voice_weights": null,
+    "hook_weights": null,
+    "length_weights": null
+  }
+}

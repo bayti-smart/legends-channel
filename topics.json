@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Teke Teke",
+      "hint": "A well-documented modern urban legend of a vengeful torso ghost that scuttles along railway tracks."
+    },
+    {
+      "topic": "Kunekune",
+      "hint": "A modern Japanese internet legend documented by digital folklorists describing an undulating, ambiguous white figure spotted in rural rice fields that drives anyone who stares too closely into irrational panic."
+    },
+    {
+      "topic": "Jinmenken (The Human-Faced Dog)",
+      "hint": "Widely documented across Japanese newspapers and folkloric studies in 1989 and 1990, this modern urban legend centers on eerie canine creatures possessing human faces that tell passersby to leave them alone."
+    },
+    {
+      "topic": "Satoru-kun",
+      "hint": "An urban legend telephone ritual where a spirit answers questions as it slowly approaches your location."
+    },
+    {
+      "topic": "Akaname",
+      "hint": "A classic Japanese yokai known for haunting unwashed bathrooms in the dead of night."
+    },
+    {
       "topic": "Yuki-onna (the snow woman)",
       "hint": "Classic yokai of Japanese folklore; documented in Lafcadio Hearn's Kwaidan and regional folktales."
     },
@@ -11,10 +31,6 @@
     {
       "topic": "Kappa",
       "hint": "River yokai of Japanese folklore with a water-filled dish on its head; widely documented."
-    },
-    {
-      "topic": "Tsukumogami",
-      "hint": "Objects that come alive after a hundred years; documented in Muromachi-era scrolls."
     },
     {
       "topic": "Jorogumo (the spider woman)",
@@ -29,10 +45,6 @@
       "hint": "Giant skeleton yokai from Edo-period art, notably Utagawa Kuniyoshi's print."
     },
     {
-      "topic": "Kokkuri-san",
-      "hint": "Japanese table-turning spirit game, related to Western spirit boards; documented origin in the Meiji era."
-    },
-    {
       "topic": "Kisaragi Station",
       "hint": "Internet legend from a 2004 post on 2channel about a train station that does not exist."
     },
@@ -45,17 +57,45 @@
       "hint": "A ritual with a stuffed doll, rice and a needle; widely discussed Japanese ritual legend."
     },
     {
+      "topic": "Hachishaku-sama (Eight Feet Tall)",
+      "hint": "A well-cataloged Japanese urban legend originating on 2channel about an unnaturally tall woman in a white summer hat who stalks travelers while making a rhythmic 'po-po-po' vocalization."
+    },
+    {
+      "topic": "Kasha",
+      "hint": "Documented in Buddhist lore and Edo-period kaidan collections such as the *Shokoku Hyakumonogatari* as a fiery feline yokai descending from storm clouds during funeral services."
+    },
+    {
+      "topic": "Betobeto-san (The Footstep Yokai)",
+      "hint": "Documented in oral traditions from Nara Prefecture, this invisible entity matches the footsteps of nocturnal travelers until they step aside and politely invite it to pass."
+    },
+    {
+      "topic": "Mokumokuren (Eyes in the Screen)",
+      "hint": "Originating in Toriyama Sekien's 1781 yokai scroll, this non-violent haunting manifests as countless staring eyes opening within the holes of neglected paper sliding doors."
+    },
+    {
+      "topic": "Aka Manto",
+      "hint": "A famous Japanese school bathroom legend offering victims a choice between red or blue paper."
+    },
+    {
+      "topic": "Kiyohime",
+      "hint": "A well-known Japanese folklore tale of a woman whose passion turned her into a fire-breathing dragon."
+    },
+    {
+      "topic": "Yotsuya Kaidan (Oiwa)",
+      "hint": "Japan's most famous traditional ghost story involving betrayal and a vengeful disfigured spirit."
+    },
+    {
+      "topic": "Tsukumogami",
+      "hint": "Objects that come alive after a hundred years; documented in Muromachi-era scrolls."
+    },
+    {
+      "topic": "Kokkuri-san",
+      "hint": "Japanese table-turning spirit game, related to Western spirit boards; documented origin in the Meiji era."
+    },
+    {
       "topic": "Aka Manto (the red cloak in the bathroom)",
       "hint": "Japanese school bathroom legend; a voice asks 'red paper or blue paper?'; several documented variants.",
       "status": "rejected"
-    },
-    {
-      "topic": "Kunekune",
-      "hint": "A modern Japanese internet legend documented by digital folklorists describing an undulating, ambiguous white figure spotted in rural rice fields that drives anyone who stares too closely into irrational panic."
-    },
-    {
-      "topic": "Hachishaku-sama (Eight Feet Tall)",
-      "hint": "A well-cataloged Japanese urban legend originating on 2channel about an unnaturally tall woman in a white summer hat who stalks travelers while making a rhythmic 'po-po-po' vocalization."
     },
     {
       "topic": "Kamaitachi",
@@ -68,10 +108,6 @@
     {
       "topic": "Ushi-oni",
       "hint": "A horned, ox-headed coastal monster extensively documented in classical emakimono scrolls and local Western Japan folktales as a harbinger of coastal illusions."
-    },
-    {
-      "topic": "Kasha",
-      "hint": "Documented in Buddhist lore and Edo-period kaidan collections such as the *Shokoku Hyakumonogatari* as a fiery feline yokai descending from storm clouds during funeral services."
     },
     {
       "topic": "Ame-onna",
@@ -93,18 +129,6 @@
     {
       "topic": "Aoandon (The Blue Lantern Ghost)",
       "hint": "Documented in Toriyama Sekien's 1779 compendium, this spirit is said to materialize once the final candle is extinguished during the Edo-period parlor game of telling one hundred ghost stories."
-    },
-    {
-      "topic": "Betobeto-san (The Footstep Yokai)",
-      "hint": "Documented in oral traditions from Nara Prefecture, this invisible entity matches the footsteps of nocturnal travelers until they step aside and politely invite it to pass."
-    },
-    {
-      "topic": "Mokumokuren (Eyes in the Screen)",
-      "hint": "Originating in Toriyama Sekien's 1781 yokai scroll, this non-violent haunting manifests as countless staring eyes opening within the holes of neglected paper sliding doors."
-    },
-    {
-      "topic": "Jinmenken (The Human-Faced Dog)",
-      "hint": "Widely documented across Japanese newspapers and folkloric studies in 1989 and 1990, this modern urban legend centers on eerie canine creatures possessing human faces that tell passersby to leave them alone."
     },
     {
       "topic": "Umi-bozu (The Sea Monk)",

@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 555,
+    "views": 556,
     "likes": 13,
     "comments": 0
   },
@@ -202,7 +202,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 905,
+    "views": 906,
     "likes": 27,
     "comments": 2
   },
@@ -324,7 +324,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 455,
+    "views": 456,
     "likes": 13,
     "comments": 0
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 257,
+    "views": 258,
     "likes": 11,
     "comments": 0
   },
@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 149,
+    "views": 150,
     "likes": 4,
     "comments": 0
   },
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 93,
+    "views": 95,
     "likes": 2,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 67,
+    "views": 68,
     "likes": 2,
     "comments": 0
   },
@@ -725,8 +725,8 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 102,
-    "likes": 0,
+    "views": 127,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -755,6 +755,9 @@
       "street",
       "street"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "views": 68,
+    "likes": 5,
+    "comments": 0
   }
 ]
