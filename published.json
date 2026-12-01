@@ -725,7 +725,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 135,
+    "views": 142,
     "likes": 2,
     "comments": 0
   },
@@ -782,6 +782,36 @@
       "street",
       "street_figure",
       "eyes",
+      "street"
+    ],
+    "privacy": "public",
+    "views": 60,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-01",
+    "published_at": "2026-12-01T11:08+00:00",
+    "topic": "Akaname",
+    "title": "The Terrifying Japanese Legend of Akaname | Scum-Licker Yokai #Shorts #Shorts",
+    "file": "2026-12-01-akaname.mp4",
+    "youtube_id": "R7tv4uqOUm0",
+    "voice": "bm_george",
+    "hook_style": "mystery",
+    "length": "medium",
+    "scenes": 10,
+    "duration_s": 67.1,
+    "hook": "Have you ever noticed a sticky grime that refuses to wash away in the quiet hours?",
+    "arts": [
+      "bathroom",
+      "bathroom_empty",
+      "corridor_figure",
+      "eyes",
+      "shrine",
+      "stall",
+      "forest",
+      "street_figure",
+      "girl",
       "street"
     ],
     "privacy": "public"
