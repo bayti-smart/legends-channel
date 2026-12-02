@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 557,
+    "views": 558,
     "likes": 13,
     "comments": 0
   },
@@ -105,7 +105,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 76,
+    "views": 79,
     "likes": 7,
     "comments": 0
   },
@@ -169,7 +169,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 159,
+    "views": 160,
     "likes": 8,
     "comments": 0
   },
@@ -353,7 +353,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 1289,
+    "views": 1290,
     "likes": 21,
     "comments": 0
   },
@@ -384,7 +384,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 385,
+    "views": 386,
     "likes": 5,
     "comments": 0
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 259,
+    "views": 260,
     "likes": 11,
     "comments": 0
   },
@@ -473,7 +473,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 99,
+    "views": 100,
     "likes": 6,
     "comments": 0
   },
@@ -597,7 +597,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 104,
+    "views": 106,
     "likes": 7,
     "comments": 0
   },
@@ -630,8 +630,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 12,
-    "likes": 2,
+    "views": 17,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 94,
+    "views": 95,
     "likes": 2,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 69,
+    "views": 71,
     "likes": 2,
     "comments": 0
   },
@@ -725,7 +725,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 142,
+    "views": 140,
     "likes": 2,
     "comments": 0
   },
@@ -756,8 +756,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 76,
-    "likes": 6,
+    "views": 79,
+    "likes": 7,
     "comments": 0
   },
   {
@@ -785,8 +785,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 60,
-    "likes": 2,
+    "views": 330,
+    "likes": 9,
     "comments": 0
   },
   {
@@ -813,6 +813,37 @@
       "street_figure",
       "girl",
       "street"
+    ],
+    "privacy": "public",
+    "views": 7,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T13:00+00:00",
+    "topic": "Aka Manto",
+    "title": "The Legend of Aka Manto | Red Cloak Japanese Urban Legend #Shorts",
+    "file": "2026-12-02-aka-manto.mp4",
+    "youtube_id": "oGHyhPOq6_o",
+    "voice": "am_onyx",
+    "hook_style": "mystery",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 58.5,
+    "hook": "Never answer the voice from the furthest stall when the school goes quiet.",
+    "arts": [
+      "school",
+      "bathroom_empty",
+      "stall",
+      "mask",
+      "corridor_figure",
+      "eyes",
+      "bathroom",
+      "eyes",
+      "shrine",
+      "street_figure",
+      "school"
     ],
     "privacy": "public"
   }
