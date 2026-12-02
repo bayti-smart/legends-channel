@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 184,
+    "views": 185,
     "likes": 5,
     "comments": 0
   },
@@ -785,8 +785,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 330,
-    "likes": 9,
+    "views": 540,
+    "likes": 13,
     "comments": 0
   },
   {
@@ -844,6 +844,35 @@
       "shrine",
       "street_figure",
       "school"
+    ],
+    "privacy": "public",
+    "views": 6,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T17:21+00:00",
+    "topic": "Kiyohime",
+    "title": "The Terrifying Legend of Kiyohime | Japan's Fire Dragon Yokai #Shorts #Shorts",
+    "file": "2026-12-02-kiyohime.mp4",
+    "youtube_id": "9ZNDA5mYI8s",
+    "voice": "am_onyx",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 71.3,
+    "hook": "Long ago, in the traditions of Japan, an unbroken promise held the weight of destiny itself.",
+    "arts": [
+      "shrine",
+      "forest",
+      "forest",
+      "street_figure",
+      "eyes",
+      "shrine",
+      "eyes",
+      "shrine",
+      "forest"
     ],
     "privacy": "public"
   }
