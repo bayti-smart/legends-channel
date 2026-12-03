@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 558,
+    "views": 565,
     "likes": 13,
     "comments": 0
   },
@@ -169,7 +169,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 160,
+    "views": 163,
     "likes": 8,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 67,
+    "views": 68,
     "likes": 2,
     "comments": 0
   },
@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 151,
+    "views": 152,
     "likes": 4,
     "comments": 0
   },
@@ -597,7 +597,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 106,
+    "views": 110,
     "likes": 7,
     "comments": 0
   },
@@ -630,8 +630,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 17,
-    "likes": 3,
+    "views": 18,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 95,
+    "views": 94,
     "likes": 2,
     "comments": 0
   },
@@ -725,7 +725,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 140,
+    "views": 141,
     "likes": 2,
     "comments": 0
   },
@@ -756,7 +756,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 79,
+    "views": 80,
     "likes": 7,
     "comments": 0
   },
@@ -785,8 +785,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 540,
-    "likes": 13,
+    "views": 751,
+    "likes": 14,
     "comments": 0
   },
   {
@@ -846,8 +846,8 @@
       "school"
     ],
     "privacy": "public",
-    "views": 6,
-    "likes": 0,
+    "views": 40,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -873,6 +873,36 @@
       "eyes",
       "shrine",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 15,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-03",
+    "published_at": "2026-12-03T16:56+00:00",
+    "topic": "Yotsuya Kaidan (Oiwa)",
+    "title": "The Terrifying Japanese Legend of Yotsuya Kaidan #Shorts",
+    "file": "2026-12-03-yotsuya-kaidan-oiwa.mp4",
+    "youtube_id": "5aN9c6mLJOM",
+    "voice": "am_onyx",
+    "hook_style": "warning",
+    "length": "medium",
+    "scenes": 10,
+    "duration_s": 68.4,
+    "hook": "Do not trust the vows of a desperate man.",
+    "arts": [
+      "shrine",
+      "street",
+      "street_figure",
+      "eyes",
+      "shrine",
+      "shrine",
+      "forest",
+      "street",
+      "shrine",
+      "shrine"
     ],
     "privacy": "public"
   }
