@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 565,
+    "views": 564,
     "likes": 13,
     "comments": 0
   },
@@ -631,7 +631,7 @@
     ],
     "privacy": "public",
     "views": 18,
-    "likes": 4,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -662,7 +662,7 @@
     ],
     "privacy": "public",
     "views": 94,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -695,7 +695,7 @@
     ],
     "privacy": "public",
     "views": 71,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -726,7 +726,7 @@
     ],
     "privacy": "public",
     "views": 141,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -757,7 +757,7 @@
     ],
     "privacy": "public",
     "views": 80,
-    "likes": 7,
+    "likes": 8,
     "comments": 0
   },
   {
@@ -785,8 +785,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 751,
-    "likes": 14,
+    "views": 747,
+    "likes": 15,
     "comments": 0
   },
   {
@@ -816,7 +816,7 @@
     ],
     "privacy": "public",
     "views": 7,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -846,8 +846,8 @@
       "school"
     ],
     "privacy": "public",
-    "views": 40,
-    "likes": 1,
+    "views": 51,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -875,8 +875,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 15,
-    "likes": 2,
+    "views": 17,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -903,6 +903,37 @@
       "street",
       "shrine",
       "shrine"
+    ],
+    "privacy": "public",
+    "views": 51,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-03",
+    "published_at": "2026-12-03T21:33+00:00",
+    "topic": "Umi-bozu (The Sea Monk)",
+    "title": "The Terrifying Legend of Umi-bozu: The Sea Monk #Shorts",
+    "file": "2026-12-03-umi-bozu-the-sea-monk.mp4",
+    "youtube_id": "BizKCxDOPig",
+    "voice": "am_onyx",
+    "hook_style": "claim",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 64.8,
+    "hook": "Never ignore a calm sea, for the Umi-bozu may lurk beneath the black surface.",
+    "arts": [
+      "school",
+      "corridor",
+      "bathroom",
+      "street",
+      "forest",
+      "mask",
+      "stall",
+      "eyes",
+      "school",
+      "corridor",
+      "bathroom"
     ],
     "privacy": "public"
   }
