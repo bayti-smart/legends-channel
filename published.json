@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 564,
+    "views": 565,
     "likes": 13,
     "comments": 0
   },
@@ -473,7 +473,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 100,
+    "views": 103,
     "likes": 6,
     "comments": 0
   },
@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 152,
+    "views": 153,
     "likes": 4,
     "comments": 0
   },
@@ -597,7 +597,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 110,
+    "views": 112,
     "likes": 7,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 18,
+    "views": 19,
     "likes": 5,
     "comments": 0
   },
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 94,
+    "views": 95,
     "likes": 3,
     "comments": 0
   },
@@ -815,7 +815,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 7,
+    "views": 8,
     "likes": 3,
     "comments": 0
   },
@@ -846,7 +846,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 51,
+    "views": 54,
     "likes": 2,
     "comments": 0
   },
@@ -875,7 +875,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 17,
+    "views": 22,
     "likes": 3,
     "comments": 0
   },
@@ -905,8 +905,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 51,
-    "likes": 1,
+    "views": 77,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -933,6 +933,37 @@
       "eyes",
       "school",
       "corridor",
+      "bathroom"
+    ],
+    "privacy": "public",
+    "views": 10,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-04",
+    "published_at": "2026-12-04T11:06+00:00",
+    "topic": "Akaname (The Filth Licker)",
+    "title": "The Terrifying Japanese Legend of Akaname | The Filth Licker #Shorts",
+    "file": "2026-12-04-akaname-the-filth-licker.mp4",
+    "youtube_id": "g6us4g4WyOI",
+    "voice": "am_onyx",
+    "hook_style": "mystery",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 65.4,
+    "hook": "Every morning, the grime in an uncleaned bath mysteriously vanishes.",
+    "arts": [
+      "bathroom_empty",
+      "bathroom",
+      "corridor",
+      "corridor_figure",
+      "eyes",
+      "stall",
+      "bathroom_empty",
+      "eyes",
+      "bathroom",
+      "bathroom_empty",
       "bathroom"
     ],
     "privacy": "public"
