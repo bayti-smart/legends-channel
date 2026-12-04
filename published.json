@@ -353,7 +353,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 1290,
+    "views": 1291,
     "likes": 21,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 68,
+    "views": 69,
     "likes": 2,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 185,
+    "views": 186,
     "likes": 5,
     "comments": 0
   },
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 95,
+    "views": 96,
     "likes": 3,
     "comments": 0
   },
@@ -875,8 +875,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 22,
-    "likes": 3,
+    "views": 24,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 77,
+    "views": 88,
     "likes": 5,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 10,
+    "views": 16,
     "likes": 1,
     "comments": 0
   },
@@ -965,6 +965,35 @@
       "bathroom",
       "bathroom_empty",
       "bathroom"
+    ],
+    "privacy": "public",
+    "views": 175,
+    "likes": 1,
+    "comments": 1
+  },
+  {
+    "date": "2026-12-04",
+    "published_at": "2026-12-04T22:16+00:00",
+    "topic": "Kawauso (The Shape-shifting Otter)",
+    "title": "The Terrifying Legend of Japan's Shapeshifting Otter Yokai #Shorts",
+    "file": "2026-12-04-kawauso-the-shape-shifting-otter.mp4",
+    "youtube_id": "23TkGjXsQeM",
+    "voice": "am_onyx",
+    "hook_style": "question",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 60.5,
+    "hook": "Who is that silent traveler waiting for you in the cold midnight fog?",
+    "arts": [
+      "street_figure",
+      "forest",
+      "street",
+      "shrine",
+      "street_figure",
+      "forest",
+      "eyes",
+      "street",
+      "shrine"
     ],
     "privacy": "public"
   }
