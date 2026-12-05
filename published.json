@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 565,
+    "views": 566,
     "likes": 13,
     "comments": 0
   },
@@ -202,7 +202,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 906,
+    "views": 907,
     "likes": 27,
     "comments": 2
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 19,
+    "views": 21,
     "likes": 5,
     "comments": 0
   },
@@ -785,7 +785,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 747,
+    "views": 752,
     "likes": 15,
     "comments": 0
   },
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 91,
+    "views": 96,
     "likes": 5,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 25,
+    "views": 37,
     "likes": 2,
     "comments": 0
   },
@@ -967,8 +967,8 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 180,
-    "likes": 1,
+    "views": 187,
+    "likes": 2,
     "comments": 1
   },
   {
@@ -996,8 +996,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 169,
-    "likes": 6,
+    "views": 207,
+    "likes": 8,
     "comments": 0
   },
   {
@@ -1024,6 +1024,39 @@
       "forest",
       "eyes",
       "street",
+      "forest"
+    ],
+    "privacy": "public",
+    "views": 183,
+    "likes": 4,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-05",
+    "published_at": "2026-12-05T22:11+00:00",
+    "topic": "Jiangshi (The Hopping Corpse)",
+    "title": "The Terrifying Chinese Legend of the Jiangshi | Hopping Corpse #Shorts",
+    "file": "2026-12-05-jiangshi-the-hopping-corpse.mp4",
+    "youtube_id": "TPfaPhjrwIM",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 84.4,
+    "hook": "Would you know what to do if a frozen corpse suddenly stood upright?",
+    "arts": [
+      "forest",
+      "street_figure",
+      "forest",
+      "street",
+      "forest",
+      "eyes",
+      "street_figure",
+      "forest",
+      "street",
+      "street_figure",
+      "forest",
+      "eyes",
       "forest"
     ],
     "privacy": "public"
