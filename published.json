@@ -75,7 +75,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 55,
+    "views": 57,
     "likes": 5,
     "comments": 0
   },
@@ -138,7 +138,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 112,
+    "views": 114,
     "likes": 4,
     "comments": 0
   },
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 88,
+    "views": 91,
     "likes": 5,
     "comments": 0
   },
@@ -936,8 +936,8 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 16,
-    "likes": 1,
+    "views": 25,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 175,
+    "views": 180,
     "likes": 1,
     "comments": 1
   },
@@ -994,6 +994,37 @@
       "eyes",
       "street",
       "shrine"
+    ],
+    "privacy": "public",
+    "views": 169,
+    "likes": 6,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-05",
+    "published_at": "2026-12-05T03:19+00:00",
+    "topic": "The Dullahan",
+    "title": "The Terrifying Irish Legend of the Dullahan #Shorts",
+    "file": "2026-12-05-the-dullahan.mp4",
+    "youtube_id": "hpZcRX_V7Ec",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 64.1,
+    "hook": "If a black horse stops outside your door tonight, someone inside will not survive the dawn.",
+    "arts": [
+      "forest",
+      "street_figure",
+      "forest",
+      "eyes",
+      "eyes",
+      "street",
+      "street_figure",
+      "forest",
+      "eyes",
+      "street",
+      "forest"
     ],
     "privacy": "public"
   }
