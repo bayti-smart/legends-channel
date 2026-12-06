@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 566,
+    "views": 567,
     "likes": 13,
     "comments": 0
   },
@@ -473,7 +473,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 103,
+    "views": 104,
     "likes": 6,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 186,
+    "views": 188,
     "likes": 5,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 37,
+    "views": 39,
     "likes": 2,
     "comments": 0
   },
@@ -996,7 +996,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 207,
+    "views": 208,
     "likes": 8,
     "comments": 0
   },
@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 183,
+    "views": 190,
     "likes": 4,
     "comments": 0
   },
@@ -1056,6 +1056,35 @@
       "street",
       "street_figure",
       "forest",
+      "eyes",
+      "forest"
+    ],
+    "privacy": "public",
+    "views": 52,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-06",
+    "published_at": "2026-12-06T02:52+00:00",
+    "topic": "Black Shuck",
+    "title": "The Terrifying English Legend of Black Shuck #Shorts",
+    "file": "2026-12-06-black-shuck.mp4",
+    "youtube_id": "ZjIQK-H4Fns",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 63.2,
+    "hook": "If you hear howling in the fog, some say to meet the phantom warns your life will end within the year.",
+    "arts": [
+      "forest",
+      "forest",
+      "street_figure",
+      "street",
+      "eyes",
+      "street",
+      "street",
       "eyes",
       "forest"
     ],
