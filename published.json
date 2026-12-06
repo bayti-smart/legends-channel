@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 567,
+    "views": 570,
     "likes": 13,
     "comments": 0
   },
@@ -75,7 +75,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 57,
+    "views": 58,
     "likes": 5,
     "comments": 0
   },
@@ -202,7 +202,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 907,
+    "views": 908,
     "likes": 27,
     "comments": 2
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 260,
+    "views": 262,
     "likes": 11,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 188,
+    "views": 189,
     "likes": 5,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 21,
+    "views": 22,
     "likes": 5,
     "comments": 0
   },
@@ -785,7 +785,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 752,
+    "views": 750,
     "likes": 15,
     "comments": 0
   },
@@ -815,7 +815,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 8,
+    "views": 9,
     "likes": 3,
     "comments": 0
   },
@@ -846,7 +846,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 54,
+    "views": 55,
     "likes": 2,
     "comments": 0
   },
@@ -875,8 +875,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 24,
-    "likes": 4,
+    "views": 25,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -905,8 +905,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 96,
-    "likes": 5,
+    "views": 98,
+    "likes": 6,
     "comments": 0
   },
   {
@@ -936,8 +936,8 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 39,
-    "likes": 2,
+    "views": 41,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -967,8 +967,8 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 187,
-    "likes": 2,
+    "views": 198,
+    "likes": 4,
     "comments": 1
   },
   {
@@ -996,8 +996,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 208,
-    "likes": 8,
+    "views": 220,
+    "likes": 9,
     "comments": 0
   },
   {
@@ -1027,8 +1027,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 190,
-    "likes": 4,
+    "views": 199,
+    "likes": 6,
     "comments": 0
   },
   {
@@ -1060,8 +1060,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 52,
-    "likes": 2,
+    "views": 72,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1087,6 +1087,35 @@
       "street",
       "eyes",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 31,
+    "likes": 3,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-06",
+    "published_at": "2026-12-06T22:21+00:00",
+    "topic": "Futakuchi-onna",
+    "title": "The Haunting Japanese Legend of Futakuchi-Onna | Two-Mouthed Woman #Shorts",
+    "file": "2026-12-06-futakuchi-onna.mp4",
+    "youtube_id": "r6udcmBLALw",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 64.3,
+    "hook": "Beware the quiet bride who never touches a single grain of food.",
+    "arts": [
+      "girl",
+      "shrine",
+      "girl",
+      "eyes",
+      "shrine",
+      "girl",
+      "eyes",
+      "shrine",
+      "shrine"
     ],
     "privacy": "public"
   }
