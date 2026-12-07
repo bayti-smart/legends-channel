@@ -202,7 +202,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 908,
+    "views": 909,
     "likes": 27,
     "comments": 2
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 189,
+    "views": 190,
     "likes": 5,
     "comments": 0
   },
@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 199,
+    "views": 200,
     "likes": 6,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 72,
+    "views": 74,
     "likes": 4,
     "comments": 0
   },
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 31,
+    "views": 34,
     "likes": 3,
     "comments": 0
   },
@@ -1113,6 +1113,39 @@
       "eyes",
       "shrine",
       "girl",
+      "eyes",
+      "shrine",
+      "shrine"
+    ],
+    "privacy": "public",
+    "views": 14,
+    "likes": 3,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-07",
+    "published_at": "2026-12-07T03:18+00:00",
+    "topic": "Nue",
+    "title": "The Terrifying Japanese Legend of the Nue | Chimera Demon #Shorts",
+    "file": "2026-12-07-nue.mp4",
+    "youtube_id": "cVvZvUpg_qU",
+    "voice": "am_onyx",
+    "hook_style": "claim",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 82.4,
+    "hook": "A crying black cloud hovering above your roof means someone inside is doomed.",
+    "arts": [
+      "shrine",
+      "shrine",
+      "shrine",
+      "shrine",
+      "shrine",
+      "shrine",
+      "eyes",
+      "eyes",
+      "shrine",
+      "shrine",
       "eyes",
       "shrine",
       "shrine"
