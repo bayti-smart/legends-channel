@@ -1,12 +1,12 @@
 {
   "queue": [
     {
-      "topic": "Teke Teke",
-      "hint": "A well-documented modern urban legend of a vengeful torso ghost that scuttles along railway tracks."
+      "topic": "Satori",
+      "hint": "The mind-reading mountain ape yokai that speaks a person's inner thoughts aloud before they can utter them."
     },
     {
-      "topic": "Kunekune",
-      "hint": "A modern Japanese internet legend documented by digital folklorists describing an undulating, ambiguous white figure spotted in rural rice fields that drives anyone who stares too closely into irrational panic."
+      "topic": "Teke Teke",
+      "hint": "A well-documented modern urban legend of a vengeful torso ghost that scuttles along railway tracks."
     },
     {
       "topic": "Jinmenken (The Human-Faced Dog)",
@@ -46,18 +46,6 @@
       "hint": "Giant skeleton yokai from Edo-period art, notably Utagawa Kuniyoshi's print."
     },
     {
-      "topic": "Kisaragi Station",
-      "hint": "Internet legend from a 2004 post on 2channel about a train station that does not exist."
-    },
-    {
-      "topic": "The Red Room (Akai Heya)",
-      "hint": "Japanese internet legend of a pop-up window and a red room; documented in 2000s Flash-animation lore."
-    },
-    {
-      "topic": "Hitori Kakurenbo (playing hide-and-seek alone)",
-      "hint": "A ritual with a stuffed doll, rice and a needle; widely discussed Japanese ritual legend."
-    },
-    {
       "topic": "Hachishaku-sama (Eight Feet Tall)",
       "hint": "A well-cataloged Japanese urban legend originating on 2channel about an unnaturally tall woman in a white summer hat who stalks travelers while making a rhythmic 'po-po-po' vocalization."
     },
@@ -72,6 +60,38 @@
     {
       "topic": "Mokumokuren (Eyes in the Screen)",
       "hint": "Originating in Toriyama Sekien's 1781 yokai scroll, this non-violent haunting manifests as countless staring eyes opening within the holes of neglected paper sliding doors."
+    },
+    {
+      "topic": "Toire no Hanako-san ritual rules",
+      "hint": "The precise three-knock school bathroom summoning ritual documented in widespread modern Japanese schoolyard folklore."
+    },
+    {
+      "topic": "Banshee",
+      "hint": "The well-documented Irish spirit whose solitary wailing outside a window heralds imminent demise in traditional families."
+    },
+    {
+      "topic": "Bake-kujira (Ghost Whale)",
+      "hint": "The skeletal phantom whale appearing off the coast accompanied by strange birds and bringing famine to coastal villages."
+    },
+    {
+      "topic": "Tsuchigumo (Earth Spider)",
+      "hint": "Ancient Japanese monstrous cavern-dwelling spider clan documented in historical chronicles like the Kojiki and Heike Monogatari."
+    },
+    {
+      "topic": "Kunekune",
+      "hint": "A modern Japanese internet legend documented by digital folklorists describing an undulating, ambiguous white figure spotted in rural rice fields that drives anyone who stares too closely into irrational panic."
+    },
+    {
+      "topic": "Kisaragi Station",
+      "hint": "Internet legend from a 2004 post on 2channel about a train station that does not exist."
+    },
+    {
+      "topic": "The Red Room (Akai Heya)",
+      "hint": "Japanese internet legend of a pop-up window and a red room; documented in 2000s Flash-animation lore."
+    },
+    {
+      "topic": "Hitori Kakurenbo (playing hide-and-seek alone)",
+      "hint": "A ritual with a stuffed doll, rice and a needle; widely discussed Japanese ritual legend."
     },
     {
       "topic": "Aka Manto",

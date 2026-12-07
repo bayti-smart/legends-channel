@@ -42,7 +42,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 570,
+    "views": 571,
     "likes": 13,
     "comments": 0
   },
@@ -138,7 +138,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 114,
+    "views": 115,
     "likes": 4,
     "comments": 0
   },
@@ -233,7 +233,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 410,
+    "views": 411,
     "likes": 17,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 22,
+    "views": 23,
     "likes": 5,
     "comments": 0
   },
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 98,
+    "views": 100,
     "likes": 6,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 41,
+    "views": 42,
     "likes": 3,
     "comments": 0
   },
@@ -1027,8 +1027,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 200,
-    "likes": 6,
+    "views": 202,
+    "likes": 7,
     "comments": 0
   },
   {
@@ -1060,8 +1060,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 74,
-    "likes": 4,
+    "views": 76,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 34,
+    "views": 36,
     "likes": 3,
     "comments": 0
   },
@@ -1118,7 +1118,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 14,
+    "views": 22,
     "likes": 3,
     "comments": 0
   },
@@ -1150,6 +1150,9 @@
       "shrine",
       "shrine"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "views": 105,
+    "likes": 5,
+    "comments": 0
   }
 ]
