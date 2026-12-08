@@ -169,7 +169,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 163,
+    "views": 164,
     "likes": 8,
     "comments": 0
   },
@@ -233,7 +233,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 411,
+    "views": 412,
     "likes": 17,
     "comments": 0
   },
@@ -324,7 +324,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 456,
+    "views": 457,
     "likes": 13,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 69,
+    "views": 70,
     "likes": 2,
     "comments": 0
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 262,
+    "views": 263,
     "likes": 11,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 42,
+    "views": 41,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 198,
+    "views": 197,
     "likes": 4,
     "comments": 1
   },
@@ -996,7 +996,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 220,
+    "views": 219,
     "likes": 9,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 76,
+    "views": 75,
     "likes": 5,
     "comments": 0
   },
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 36,
+    "views": 35,
     "likes": 3,
     "comments": 0
   },
@@ -1118,7 +1118,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 22,
+    "views": 24,
     "likes": 3,
     "comments": 0
   },
@@ -1151,8 +1151,34 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 105,
-    "likes": 5,
+    "views": 106,
+    "likes": 6,
     "comments": 0
+  },
+  {
+    "date": "2026-12-08",
+    "published_at": "2026-12-08T03:47+00:00",
+    "topic": "Satori",
+    "title": "The Mind-Reading Monster of Japanese Folklore | Satori Legend #Shorts",
+    "file": "2026-12-08-satori.mp4",
+    "youtube_id": "MUihteL-yvs",
+    "voice": "am_onyx",
+    "hook_style": "mystery",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 59.5,
+    "hook": "Deep in the foggy mountains, a unseen creature knows your exact thoughts before you even speak them.",
+    "arts": [
+      "forest",
+      "forest",
+      "eyes",
+      "forest",
+      "eyes",
+      "shrine",
+      "eyes",
+      "snow",
+      "forest"
+    ],
+    "privacy": "public"
   }
 ]
