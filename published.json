@@ -75,7 +75,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 58,
+    "views": 60,
     "likes": 5,
     "comments": 0
   },
@@ -202,7 +202,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 909,
+    "views": 910,
     "likes": 27,
     "comments": 2
   },
@@ -353,7 +353,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 1291,
+    "views": 1292,
     "likes": 21,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 70,
+    "views": 71,
     "likes": 2,
     "comments": 0
   },
@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 153,
+    "views": 154,
     "likes": 4,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 190,
+    "views": 192,
     "likes": 5,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 23,
+    "views": 24,
     "likes": 5,
     "comments": 0
   },
@@ -785,7 +785,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 750,
+    "views": 751,
     "likes": 15,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 41,
+    "views": 42,
     "likes": 3,
     "comments": 0
   },
@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 202,
+    "views": 201,
     "likes": 7,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 75,
+    "views": 76,
     "likes": 5,
     "comments": 0
   },
@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 106,
+    "views": 110,
     "likes": 6,
     "comments": 0
   },
@@ -1178,6 +1178,37 @@
       "eyes",
       "snow",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 67,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-09",
+    "published_at": "2026-12-09T00:59+00:00",
+    "topic": "Toire no Hanako-san ritual rules",
+    "title": "The Rules of Hanako-san | Japan's School Bathroom Ghost #Shorts",
+    "file": "2026-12-09-toire-no-hanako-san-ritual-rules.mp4",
+    "youtube_id": "sckJ7f1Rlx8",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 66.8,
+    "hook": "Some say you must never knock three times on the third stall of an empty school bathroom.",
+    "arts": [
+      "bathroom",
+      "corridor",
+      "corridor_figure",
+      "bathroom_empty",
+      "stall",
+      "stall",
+      "bathroom_empty",
+      "stall",
+      "girl",
+      "eyes",
+      "school"
     ],
     "privacy": "public"
   }
