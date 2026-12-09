@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 263,
+    "views": 264,
     "likes": 11,
     "comments": 0
   },
@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 154,
+    "views": 155,
     "likes": 4,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 192,
+    "views": 193,
     "likes": 5,
     "comments": 0
   },
@@ -597,7 +597,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 112,
+    "views": 114,
     "likes": 7,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 24,
+    "views": 25,
     "likes": 5,
     "comments": 0
   },
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 96,
+    "views": 98,
     "likes": 3,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 71,
+    "views": 73,
     "likes": 3,
     "comments": 0
   },
@@ -725,7 +725,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 141,
+    "views": 143,
     "likes": 3,
     "comments": 0
   },
@@ -756,7 +756,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 80,
+    "views": 82,
     "likes": 8,
     "comments": 0
   },
@@ -785,7 +785,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 751,
+    "views": 753,
     "likes": 15,
     "comments": 0
   },
@@ -815,7 +815,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 9,
+    "views": 10,
     "likes": 3,
     "comments": 0
   },
@@ -846,7 +846,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 55,
+    "views": 56,
     "likes": 2,
     "comments": 0
   },
@@ -875,7 +875,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 25,
+    "views": 27,
     "likes": 5,
     "comments": 0
   },
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 100,
+    "views": 101,
     "likes": 6,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 42,
+    "views": 44,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 197,
+    "views": 208,
     "likes": 4,
     "comments": 1
   },
@@ -996,7 +996,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 219,
+    "views": 229,
     "likes": 9,
     "comments": 0
   },
@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 201,
+    "views": 207,
     "likes": 7,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 76,
+    "views": 81,
     "likes": 5,
     "comments": 0
   },
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 35,
+    "views": 37,
     "likes": 3,
     "comments": 0
   },
@@ -1118,8 +1118,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 24,
-    "likes": 3,
+    "views": 26,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 110,
+    "views": 113,
     "likes": 6,
     "comments": 0
   },
@@ -1180,7 +1180,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 67,
+    "views": 74,
     "likes": 2,
     "comments": 0
   },
@@ -1209,6 +1209,35 @@
       "girl",
       "eyes",
       "school"
+    ],
+    "privacy": "public",
+    "views": 912,
+    "likes": 21,
+    "comments": 1
+  },
+  {
+    "date": "2026-12-09",
+    "published_at": "2026-12-09T06:25+00:00",
+    "topic": "Banshee",
+    "title": "The Terrifying Irish Legend of the Banshee #Shorts",
+    "file": "2026-12-09-banshee.mp4",
+    "youtube_id": "A33aazDlUew",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 58.9,
+    "hook": "Do not open your curtains if you hear solitary weeping outside your window tonight.",
+    "arts": [
+      "forest",
+      "street_figure",
+      "forest",
+      "forest",
+      "street",
+      "forest",
+      "eyes",
+      "street_figure",
+      "forest"
     ],
     "privacy": "public"
   }
