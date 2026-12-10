@@ -535,7 +535,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 151,
+    "views": 152,
     "likes": 3,
     "comments": 0
   },
@@ -597,7 +597,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 114,
+    "views": 115,
     "likes": 7,
     "comments": 0
   },
@@ -846,7 +846,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 56,
+    "views": 58,
     "likes": 2,
     "comments": 0
   },
@@ -875,7 +875,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 27,
+    "views": 28,
     "likes": 5,
     "comments": 0
   },
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 101,
+    "views": 102,
     "likes": 6,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 44,
+    "views": 45,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 208,
+    "views": 209,
     "likes": 4,
     "comments": 1
   },
@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 113,
+    "views": 118,
     "likes": 6,
     "comments": 0
   },
@@ -1180,7 +1180,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 74,
+    "views": 82,
     "likes": 2,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 912,
+    "views": 974,
     "likes": 21,
     "comments": 1
   },
@@ -1237,6 +1237,39 @@
       "forest",
       "eyes",
       "street_figure",
+      "forest"
+    ],
+    "privacy": "public",
+    "views": 38,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-10",
+    "published_at": "2026-12-10T05:23+00:00",
+    "topic": "Bake-kujira (Ghost Whale)",
+    "title": "The Ghost Whale That Cursed Entire Villages | Bake-kujira #Shorts",
+    "file": "2026-12-10-bake-kujira-ghost-whale.mp4",
+    "youtube_id": "4B7gvO76lhk",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 86.3,
+    "hook": "If you see white bones rising above the stormy tide, do not throw your harpoon.",
+    "arts": [
+      "school",
+      "corridor",
+      "bathroom",
+      "street",
+      "eyes",
+      "mask",
+      "eyes",
+      "eyes",
+      "school",
+      "corridor",
+      "bathroom",
+      "street",
       "forest"
     ],
     "privacy": "public"
