@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 25,
+    "views": 27,
     "likes": 5,
     "comments": 0
   },
@@ -786,7 +786,7 @@
     ],
     "privacy": "public",
     "views": 753,
-    "likes": 15,
+    "likes": 16,
     "comments": 0
   },
   {
@@ -1152,7 +1152,7 @@
     ],
     "privacy": "public",
     "views": 120,
-    "likes": 6,
+    "likes": 7,
     "comments": 0
   },
   {
@@ -1181,7 +1181,7 @@
     ],
     "privacy": "public",
     "views": 82,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1211,8 +1211,8 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1027,
-    "likes": 23,
+    "views": 1029,
+    "likes": 24,
     "comments": 2
   },
   {
@@ -1240,8 +1240,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 56,
-    "likes": 3,
+    "views": 59,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1331,6 +1331,37 @@
       "forest",
       "shrine",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 1,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-11",
+    "published_at": "2026-12-11T11:29+00:00",
+    "topic": "Bake-kujira",
+    "title": "Do Not Approach the Bone Whale | Japanese Horror Legend #Shorts #Shorts",
+    "file": "2026-12-11-bake-kujira.mp4",
+    "youtube_id": "kFC9GmJB3Zo",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 71.5,
+    "hook": "Never row your boat toward a pale white shape drifting in the storm.",
+    "arts": [
+      "eyes",
+      "street",
+      "shrine",
+      "street_figure",
+      "eyes",
+      "eyes",
+      "forest",
+      "shrine",
+      "street_figure",
+      "eyes",
+      "shrine"
     ],
     "privacy": "public"
   }
