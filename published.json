@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 72,
+    "views": 73,
     "likes": 2,
     "comments": 0
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 264,
+    "views": 265,
     "likes": 11,
     "comments": 0
   },
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 98,
+    "views": 99,
     "likes": 3,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 73,
+    "views": 76,
     "likes": 3,
     "comments": 0
   },
@@ -846,7 +846,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 58,
+    "views": 60,
     "likes": 2,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 47,
+    "views": 48,
     "likes": 3,
     "comments": 0
   },
@@ -996,7 +996,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 229,
+    "views": 230,
     "likes": 9,
     "comments": 0
   },
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 38,
+    "views": 37,
     "likes": 3,
     "comments": 0
   },
@@ -1118,7 +1118,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 27,
+    "views": 26,
     "likes": 4,
     "comments": 0
   },
@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 121,
+    "views": 120,
     "likes": 6,
     "comments": 0
   },
@@ -1180,7 +1180,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 83,
+    "views": 82,
     "likes": 2,
     "comments": 0
   },
@@ -1211,8 +1211,8 @@
       "school"
     ],
     "privacy": "public",
-    "views": 981,
-    "likes": 22,
+    "views": 1027,
+    "likes": 23,
     "comments": 2
   },
   {
@@ -1240,8 +1240,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 46,
-    "likes": 2,
+    "views": 56,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1273,8 +1273,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 14,
-    "likes": 2,
+    "views": 23,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1300,6 +1300,37 @@
       "eyes",
       "forest",
       "shrine"
+    ],
+    "privacy": "public",
+    "views": 131,
+    "likes": 5,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-11",
+    "published_at": "2026-12-11T07:28+00:00",
+    "topic": "Nure-onna",
+    "title": "The Terrifying Japanese Legend of Nure-onna | The Wet Woman #Shorts",
+    "file": "2026-12-11-nure-onna.mp4",
+    "youtube_id": "j6jaC1O0Ju0",
+    "voice": "am_onyx",
+    "hook_style": "mystery",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 76.8,
+    "hook": "If you see drenched black hair floating in calm river shallows, do not step closer.",
+    "arts": [
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "eyes",
+      "forest",
+      "shrine",
+      "forest"
     ],
     "privacy": "public"
   }
