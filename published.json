@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 155,
+    "views": 156,
     "likes": 4,
     "comments": 0
   },
@@ -875,7 +875,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 30,
+    "views": 31,
     "likes": 5,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 49,
+    "views": 50,
     "likes": 3,
     "comments": 0
   },
@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 210,
+    "views": 211,
     "likes": 7,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 83,
+    "views": 84,
     "likes": 5,
     "comments": 0
   },
@@ -1211,8 +1211,8 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1032,
-    "likes": 24,
+    "views": 1038,
+    "likes": 25,
     "comments": 2
   },
   {
@@ -1240,7 +1240,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 60,
+    "views": 61,
     "likes": 4,
     "comments": 0
   },
@@ -1274,7 +1274,7 @@
     ],
     "privacy": "public",
     "views": 29,
-    "likes": 3,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1302,7 +1302,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 134,
+    "views": 136,
     "likes": 5,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 2,
+    "views": 3,
     "likes": 2,
     "comments": 0
   },
@@ -1364,7 +1364,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0
   },
@@ -1391,6 +1391,39 @@
       "eyes",
       "street_figure",
       "eyes"
+    ],
+    "privacy": "public",
+    "views": 20,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-12",
+    "published_at": "2026-12-12T11:45+00:00",
+    "topic": "Tsuchigumo",
+    "title": "The Ancient Japanese Legend of Tsuchigumo | The Earth Spider #Shorts",
+    "file": "2026-12-12-tsuchigumo.mp4",
+    "youtube_id": "io7qaH8WhBs",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 95.8,
+    "hook": "Deep beneath the mist-veiled hills of ancient Japan, something watchful hid in the dark.",
+    "arts": [
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "eyes",
+      "shrine",
+      "shrine",
+      "shrine",
+      "eyes",
+      "eyes",
+      "forest",
+      "forest",
+      "forest"
     ],
     "privacy": "public"
   }
