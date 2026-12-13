@@ -324,7 +324,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 457,
+    "views": 459,
     "likes": 13,
     "comments": 0
   },
@@ -353,7 +353,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 1292,
+    "views": 1294,
     "likes": 21,
     "comments": 0
   },
@@ -384,7 +384,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 386,
+    "views": 388,
     "likes": 5,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 78,
+    "views": 85,
     "likes": 2,
     "comments": 0
   },
@@ -442,7 +442,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 265,
+    "views": 266,
     "likes": 11,
     "comments": 0
   },
@@ -535,7 +535,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 152,
+    "views": 153,
     "likes": 3,
     "comments": 0
   },
@@ -597,7 +597,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 119,
+    "views": 120,
     "likes": 7,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 29,
+    "views": 30,
     "likes": 5,
     "comments": 0
   },
@@ -661,7 +661,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 100,
+    "views": 101,
     "likes": 3,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 79,
+    "views": 83,
     "likes": 3,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 50,
+    "views": 54,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 211,
+    "views": 212,
     "likes": 4,
     "comments": 1
   },
@@ -996,7 +996,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 233,
+    "views": 232,
     "likes": 9,
     "comments": 0
   },
@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 211,
+    "views": 210,
     "likes": 7,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 84,
+    "views": 83,
     "likes": 5,
     "comments": 0
   },
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 39,
+    "views": 38,
     "likes": 3,
     "comments": 0
   },
@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 125,
+    "views": 129,
     "likes": 7,
     "comments": 0
   },
@@ -1180,7 +1180,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 85,
+    "views": 86,
     "likes": 3,
     "comments": 0
   },
@@ -1211,8 +1211,8 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1038,
-    "likes": 25,
+    "views": 1069,
+    "likes": 26,
     "comments": 2
   },
   {
@@ -1240,7 +1240,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 61,
+    "views": 62,
     "likes": 4,
     "comments": 0
   },
@@ -1273,8 +1273,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 29,
-    "likes": 4,
+    "views": 31,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1302,7 +1302,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 136,
+    "views": 141,
     "likes": 5,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 3,
+    "views": 4,
     "likes": 2,
     "comments": 0
   },
@@ -1364,8 +1364,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 12,
-    "likes": 0,
+    "views": 30,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1393,8 +1393,8 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 20,
-    "likes": 0,
+    "views": 50,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -1424,6 +1424,39 @@
       "forest",
       "forest",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 153,
+    "likes": 9,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-13",
+    "published_at": "2026-12-13T09:34+00:00",
+    "topic": "Kurote",
+    "title": "The Japanese Legend of Kurote: The Hairy Hand in the Dark #Shorts",
+    "file": "2026-12-13-kurote.mp4",
+    "youtube_id": "BrUjlFa5eM4",
+    "voice": "bm_george",
+    "hook_style": "mystery",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 70.8,
+    "hook": "A coarse, freezing touch brushes against your ankle in the pitch-black hallway.",
+    "arts": [
+      "corridor",
+      "corridor_figure",
+      "corridor",
+      "corridor",
+      "corridor",
+      "corridor_figure",
+      "corridor",
+      "corridor_figure",
+      "eyes",
+      "eyes",
+      "shrine",
+      "corridor_figure",
+      "corridor"
     ],
     "privacy": "public"
   }
