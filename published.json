@@ -295,7 +295,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 87,
+    "views": 88,
     "likes": 3,
     "comments": 0
   },
@@ -353,7 +353,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 1294,
+    "views": 1297,
     "likes": 21,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 85,
+    "views": 86,
     "likes": 2,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 195,
+    "views": 196,
     "likes": 5,
     "comments": 0
   },
@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 30,
+    "views": 33,
     "likes": 5,
     "comments": 0
   },
@@ -815,8 +815,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 12,
-    "likes": 3,
+    "views": 14,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 103,
+    "views": 104,
     "likes": 6,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 54,
+    "views": 55,
     "likes": 3,
     "comments": 0
   },
@@ -967,8 +967,8 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 212,
-    "likes": 4,
+    "views": 214,
+    "likes": 5,
     "comments": 1
   },
   {
@@ -1060,8 +1060,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 83,
-    "likes": 5,
+    "views": 85,
+    "likes": 6,
     "comments": 0
   },
   {
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1069,
+    "views": 1073,
     "likes": 26,
     "comments": 2
   },
@@ -1240,8 +1240,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 62,
-    "likes": 4,
+    "views": 63,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -1274,7 +1274,7 @@
     ],
     "privacy": "public",
     "views": 31,
-    "likes": 3,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1302,8 +1302,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 141,
-    "likes": 5,
+    "views": 142,
+    "likes": 6,
     "comments": 0
   },
   {
@@ -1334,7 +1334,7 @@
     ],
     "privacy": "public",
     "views": 4,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1365,7 +1365,7 @@
     ],
     "privacy": "public",
     "views": 30,
-    "likes": 3,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1393,8 +1393,8 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 50,
-    "likes": 2,
+    "views": 65,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1426,8 +1426,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 153,
-    "likes": 9,
+    "views": 165,
+    "likes": 11,
     "comments": 0
   },
   {
@@ -1457,6 +1457,35 @@
       "shrine",
       "corridor_figure",
       "corridor"
+    ],
+    "privacy": "public",
+    "views": 95,
+    "likes": 3,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-14",
+    "published_at": "2026-12-14T05:16+00:00",
+    "topic": "Kikimora",
+    "title": "The Terrifying Slavic Legend of the Kikimora | Sleep Paralysis Spirit #Shorts",
+    "file": "2026-12-14-kikimora.mp4",
+    "youtube_id": "Sl6kRy74rrk",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 52.7,
+    "hook": "Have you ever awakened in the dark, unable to move a single muscle?",
+    "arts": [
+      "eyes",
+      "forest",
+      "girl",
+      "eyes",
+      "forest",
+      "eyes",
+      "forest",
+      "girl",
+      "eyes"
     ],
     "privacy": "public"
   }
