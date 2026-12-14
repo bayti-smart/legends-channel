@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 33,
+    "views": 34,
     "likes": 5,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 83,
+    "views": 84,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 214,
+    "views": 215,
     "likes": 5,
     "comments": 1
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 4,
+    "views": 5,
     "likes": 3,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 65,
+    "views": 68,
     "likes": 3,
     "comments": 0
   },
@@ -1426,8 +1426,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 165,
-    "likes": 11,
+    "views": 166,
+    "likes": 12,
     "comments": 0
   },
   {
@@ -1460,7 +1460,7 @@
     ],
     "privacy": "public",
     "views": 95,
-    "likes": 3,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1486,6 +1486,37 @@
       "forest",
       "girl",
       "eyes"
+    ],
+    "privacy": "public",
+    "views": 25,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-14",
+    "published_at": "2026-12-14T09:55+00:00",
+    "topic": "The Nuckelavee",
+    "title": "The Terrifying Scottish Legend of the Nuckelavee #Shorts",
+    "file": "2026-12-14-the-nuckelavee.mp4",
+    "youtube_id": "gw-qY7woWQ0",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 70.7,
+    "hook": "Never walk the northern island shores alone when the tide turns cold.",
+    "arts": [
+      "school",
+      "corridor",
+      "bathroom",
+      "street",
+      "forest",
+      "eyes",
+      "stall",
+      "eyes",
+      "school",
+      "corridor",
+      "bathroom"
     ],
     "privacy": "public"
   }
