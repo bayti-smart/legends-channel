@@ -353,7 +353,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 1297,
+    "views": 1298,
     "likes": 21,
     "comments": 0
   },
@@ -413,7 +413,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 86,
+    "views": 87,
     "likes": 2,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 197,
+    "views": 198,
     "likes": 5,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 84,
+    "views": 86,
     "likes": 3,
     "comments": 0
   },
@@ -875,7 +875,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 31,
+    "views": 32,
     "likes": 5,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 58,
+    "views": 59,
     "likes": 3,
     "comments": 0
   },
@@ -1459,7 +1459,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 98,
+    "views": 102,
     "likes": 5,
     "comments": 0
   },
@@ -1488,7 +1488,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 53,
+    "views": 59,
     "likes": 2,
     "comments": 0
   },
@@ -1519,8 +1519,38 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 74,
+    "views": 77,
     "likes": 2,
     "comments": 0
+  },
+  {
+    "date": "2026-12-15",
+    "published_at": "2026-12-15T11:56+00:00",
+    "topic": "Kuchisake-onna (The Slit-Mouthed Woman)",
+    "title": "The Terrifying Rules of Kuchisake-onna | Japanese Urban Legend #Shorts",
+    "file": "2026-12-15-kuchisake-onna-the-slit-mouthed-woman.mp4",
+    "youtube_id": "3o6ncrb_XWA",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 76.0,
+    "hook": "If a masked woman asks if she is pretty, your answer decides your fate.",
+    "arts": [
+      "street_figure",
+      "street",
+      "mask",
+      "mask",
+      "street_figure",
+      "eyes",
+      "mask",
+      "street",
+      "street_figure",
+      "street",
+      "street_figure",
+      "eyes",
+      "street"
+    ],
+    "privacy": "public"
   }
 ]
