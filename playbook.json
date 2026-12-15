@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-07",
-  "based_on_videos": 33,
-  "guidance": "Prioritize high-urgency sensory hooks under 60 seconds (50-55s target). Hook with auditory or visceral triggers ('If you hear...', 'A crying black cloud...'). Focus on creepy ritual legends, malevolent urban ghosts, and distinct creature lore with clear survival rules. Avoid slow mythological summaries. Deliver cold, ominous pacing with bm_george slightly favored for gritty tales, keeping am_onyx for eerie atmospheric mysteries.",
+  "updated": "2026-12-15",
+  "based_on_videos": 46,
+  "guidance": "Focus on urban legends with interactive ritual rules and forbidden actions (e.g., 'never knock three times'). Open immediately using a direct claim or severe warning hook that establishes stakes in the first two seconds. Structure the story chronologically: the forbidden condition, the subtle arrival of the entity, and the eerie consequence. Keep pacing suspenseful without rush, aiming for a 55 to 70-second duration (130-150 words). Tone should be quiet, chilling, and grounded, avoiding theatrical melodrama. Prioritize recognizable settings like hallways, mirrors, and late-night roads.",
   "voice_weights": {
-    "am_onyx": 0.45,
-    "bm_george": 0.55
+    "am_onyx": 0.35,
+    "bm_george": 0.65
   },
   "hook_weights": {
-    "question": 0.15,
-    "warning": 0.2,
+    "question": 0.22,
+    "warning": 0.18,
     "claim": 0.35,
-    "mystery": 0.3
+    "mystery": 0.25
   },
   "length_weights": {
-    "short": 0.5,
-    "medium": 0.35,
-    "long": 0.15
+    "short": 0.35,
+    "medium": 0.45,
+    "long": 0.2
   },
   "topic_priorities": [
-    "sound-based yokai",
-    "paranormal rituals",
-    "creepy urban encounters",
-    "fatal curse legends"
+    "school bathroom legends",
+    "ritual rules and games",
+    "forbidden nighttime encounters",
+    "creepy modern urban folklore"
   ],
   "previous": {
-    "guidance": "Focus on high-tension hooks using strong mystery or bold claims in the first 3 seconds to freeze scrolling. Keep scripts under 60 seconds (short format), aiming for 50-55 seconds total duration. Prioritize interactive urban legends, ritual games, and disturbing modern folklore over slow ancient myths. Use direct, immersive second-person narration ('you wake up...', 'some say you should never...'). Keep the tone atmospheric, eerie, and fast-paced with an immediate payoff.",
+    "guidance": "Prioritize high-urgency sensory hooks under 60 seconds (50-55s target). Hook with auditory or visceral triggers ('If you hear...', 'A crying black cloud...'). Focus on creepy ritual legends, malevolent urban ghosts, and distinct creature lore with clear survival rules. Avoid slow mythological summaries. Deliver cold, ominous pacing with bm_george slightly favored for gritty tales, keeping am_onyx for eerie atmospheric mysteries.",
     "voice_weights": {
       "am_onyx": 0.45,
       "bm_george": 0.55
     },
     "hook_weights": {
-      "question": 0.25,
-      "warning": 0.17,
-      "claim": 0.28,
+      "question": 0.15,
+      "warning": 0.2,
+      "claim": 0.35,
       "mystery": 0.3
     },
     "length_weights": {
-      "short": 0.45,
+      "short": 0.5,
       "medium": 0.35,
-      "long": 0.2
+      "long": 0.15
     }
   }
 }

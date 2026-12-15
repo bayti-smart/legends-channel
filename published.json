@@ -504,7 +504,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 156,
+    "views": 158,
     "likes": 4,
     "comments": 0
   },
@@ -566,7 +566,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 196,
+    "views": 197,
     "likes": 5,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 55,
+    "views": 58,
     "likes": 3,
     "comments": 0
   },
@@ -1180,7 +1180,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 86,
+    "views": 87,
     "likes": 3,
     "comments": 0
   },
@@ -1302,7 +1302,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 142,
+    "views": 144,
     "likes": 6,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 68,
+    "views": 72,
     "likes": 3,
     "comments": 0
   },
@@ -1426,8 +1426,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 166,
-    "likes": 12,
+    "views": 172,
+    "likes": 13,
     "comments": 0
   },
   {
@@ -1459,8 +1459,8 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 95,
-    "likes": 4,
+    "views": 98,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -1488,8 +1488,8 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 25,
-    "likes": 0,
+    "views": 53,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -1518,6 +1518,9 @@
       "corridor",
       "bathroom"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "views": 74,
+    "likes": 2,
+    "comments": 0
   }
 ]

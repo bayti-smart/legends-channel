@@ -1,8 +1,29 @@
 {
   "queue": [
     {
-      "topic": "Satori",
-      "hint": "The mind-reading mountain ape yokai that speaks a person's inner thoughts aloud before they can utter them."
+      "topic": "Toire no Hanako-san ritual rules",
+      "hint": "The precise three-knock school bathroom summoning ritual documented in widespread modern Japanese schoolyard folklore."
+    },
+    {
+      "topic": "Kuchisake-onna (The Slit-Mouthed Woman)",
+      "hint": "Well-documented 1970s Japanese urban legend focusing on her eerie question and the specific ritual responses needed to escape."
+    },
+    {
+      "topic": "Bake-danuki (The Trickster Raccoon Dog)",
+      "hint": "Classical Japanese folklore about magical shapeshifters setting deceptive illusions for nighttime wanderers."
+    },
+    {
+      "topic": "Satoru-kun",
+      "hint": "An urban legend telephone ritual where a spirit answers questions as it slowly approaches your location.",
+      "status": "rejected"
+    },
+    {
+      "topic": "Kawauso (The Shape-shifting Otter)",
+      "hint": "Documented in classic Edo-period folklore compilations, these trickster spirits disguise themselves as human townspeople wearing woven hats to buy sake and confuse nighttime travelers."
+    },
+    {
+      "topic": "The Púca (Celtic Shapeshifter)",
+      "hint": "Irish folklore featuring a dark shapeshifting phantom that offers midnight rides to travelers."
     },
     {
       "topic": "Teke Teke",
@@ -13,11 +34,6 @@
       "hint": "Widely documented across Japanese newspapers and folkloric studies in 1989 and 1990, this modern urban legend centers on eerie canine creatures possessing human faces that tell passersby to leave them alone."
     },
     {
-      "topic": "Satoru-kun",
-      "hint": "An urban legend telephone ritual where a spirit answers questions as it slowly approaches your location.",
-      "status": "rejected"
-    },
-    {
       "topic": "Akaname",
       "hint": "A classic Japanese yokai known for haunting unwashed bathrooms in the dead of night."
     },
@@ -26,68 +42,16 @@
       "hint": "Classic yokai of Japanese folklore; documented in Lafcadio Hearn's Kwaidan and regional folktales."
     },
     {
-      "topic": "Noppera-bo (the faceless ghost)",
-      "hint": "Yokai with no face; famous story recorded by Lafcadio Hearn in Kwaidan."
-    },
-    {
       "topic": "Kappa",
       "hint": "River yokai of Japanese folklore with a water-filled dish on its head; widely documented."
-    },
-    {
-      "topic": "Jorogumo (the spider woman)",
-      "hint": "Yokai in Edo-period texts, a spider that takes the form of a woman."
-    },
-    {
-      "topic": "Rokurokubi (the long-necked woman)",
-      "hint": "Yokai in Edo-period texts and Hearn's Kwaidan; two documented types."
-    },
-    {
-      "topic": "Gashadokuro (the giant skeleton)",
-      "hint": "Giant skeleton yokai from Edo-period art, notably Utagawa Kuniyoshi's print."
     },
     {
       "topic": "Hachishaku-sama (Eight Feet Tall)",
       "hint": "A well-cataloged Japanese urban legend originating on 2channel about an unnaturally tall woman in a white summer hat who stalks travelers while making a rhythmic 'po-po-po' vocalization."
     },
     {
-      "topic": "Kasha",
-      "hint": "Documented in Buddhist lore and Edo-period kaidan collections such as the *Shokoku Hyakumonogatari* as a fiery feline yokai descending from storm clouds during funeral services."
-    },
-    {
-      "topic": "Betobeto-san (The Footstep Yokai)",
-      "hint": "Documented in oral traditions from Nara Prefecture, this invisible entity matches the footsteps of nocturnal travelers until they step aside and politely invite it to pass."
-    },
-    {
-      "topic": "Mokumokuren (Eyes in the Screen)",
-      "hint": "Originating in Toriyama Sekien's 1781 yokai scroll, this non-violent haunting manifests as countless staring eyes opening within the holes of neglected paper sliding doors."
-    },
-    {
-      "topic": "Toire no Hanako-san ritual rules",
-      "hint": "The precise three-knock school bathroom summoning ritual documented in widespread modern Japanese schoolyard folklore."
-    },
-    {
-      "topic": "Banshee",
-      "hint": "The well-documented Irish spirit whose solitary wailing outside a window heralds imminent demise in traditional families."
-    },
-    {
-      "topic": "Bake-kujira (Ghost Whale)",
-      "hint": "The skeletal phantom whale appearing off the coast accompanied by strange birds and bringing famine to coastal villages."
-    },
-    {
-      "topic": "Tsuchigumo (Earth Spider)",
-      "hint": "Ancient Japanese monstrous cavern-dwelling spider clan documented in historical chronicles like the Kojiki and Heike Monogatari."
-    },
-    {
       "topic": "Kunekune",
       "hint": "A modern Japanese internet legend documented by digital folklorists describing an undulating, ambiguous white figure spotted in rural rice fields that drives anyone who stares too closely into irrational panic."
-    },
-    {
-      "topic": "Kisaragi Station",
-      "hint": "Internet legend from a 2004 post on 2channel about a train station that does not exist."
-    },
-    {
-      "topic": "The Red Room (Akai Heya)",
-      "hint": "Japanese internet legend of a pop-up window and a red room; documented in 2000s Flash-animation lore."
     },
     {
       "topic": "Hitori Kakurenbo (playing hide-and-seek alone)",
@@ -102,6 +66,99 @@
       "hint": "A well-known Japanese folklore tale of a woman whose passion turned her into a fire-breathing dragon."
     },
     {
+      "topic": "Aka Manto (the red cloak in the bathroom)",
+      "hint": "Japanese school bathroom legend; a voice asks 'red paper or blue paper?'; several documented variants.",
+      "status": "rejected"
+    },
+    {
+      "topic": "Baku",
+      "hint": "A chimerical spirit with roots in Chinese and Japanese folklore recorded in historical texts like the *Wakan Sansai Zue*, traditionally summoned to swallow nightmares but feared for consuming hopes if left unsatisfied."
+    },
+    {
+      "topic": "The Dullahan",
+      "hint": "Documented in Thomas Crofton Croker's 1825 collection of Irish folklore, this headless equestrian carries its own grinning head aloft like a lantern to signal the arrival of the supernatural."
+    },
+    {
+      "topic": "Black Shuck",
+      "hint": "Formally recorded in Abraham Fleming's 1577 parish account 'A Strange and Terrible Wonder', this phantom black hound is a staple of East Anglian folklore that stalks foggy rural crossroads."
+    },
+    {
+      "topic": "Bake-kujira",
+      "hint": "Originating from coastal Shimane prefecture folklore, this ghostly skeletal whale appears on rainy nights accompanied by eerie flocks of seabirds."
+    },
+    {
+      "topic": "The Nuckelavee",
+      "hint": "Detailed in 19th-century Orcadian folklore records by Walter Traill Dennison as a dreaded, skinless maritime terror that wilts crops and spreads disease with its breath."
+    },
+    {
+      "topic": "The Púca",
+      "hint": "Documented across centuries of Irish folklore by scholars like Douglas Hyde as a nocturnal, shapeshifting trickster who takes unwary travelers on wild rides."
+    },
+    {
+      "topic": "The Draugr (Norse Tomb Guardians)",
+      "hint": "Recorded Scandinavian sagas detailing undead barrow-wights with superhuman strength defending ancient burial mounds."
+    },
+    {
+      "topic": "Tengu (The Mountain Watcher)",
+      "hint": "Deeply chronicled Japanese mountain spirits known for trickery and kidnapping arrogant travelers in the pines."
+    },
+    {
+      "topic": "The Jersey Devil",
+      "hint": "Centuries-old American pine-forest legend with recurring documented sightings of a horned bipedal phantom."
+    },
+    {
+      "topic": "Satori",
+      "hint": "The mind-reading mountain ape yokai that speaks a person's inner thoughts aloud before they can utter them."
+    },
+    {
+      "topic": "Noppera-bo (the faceless ghost)",
+      "hint": "Yokai with no face; famous story recorded by Lafcadio Hearn in Kwaidan."
+    },
+    {
+      "topic": "Jorogumo (the spider woman)",
+      "hint": "Yokai in Edo-period texts, a spider that takes the form of a woman."
+    },
+    {
+      "topic": "Rokurokubi (the long-necked woman)",
+      "hint": "Yokai in Edo-period texts and Hearn's Kwaidan; two documented types."
+    },
+    {
+      "topic": "Gashadokuro (the giant skeleton)",
+      "hint": "Giant skeleton yokai from Edo-period art, notably Utagawa Kuniyoshi's print."
+    },
+    {
+      "topic": "Kasha",
+      "hint": "Documented in Buddhist lore and Edo-period kaidan collections such as the *Shokoku Hyakumonogatari* as a fiery feline yokai descending from storm clouds during funeral services."
+    },
+    {
+      "topic": "Betobeto-san (The Footstep Yokai)",
+      "hint": "Documented in oral traditions from Nara Prefecture, this invisible entity matches the footsteps of nocturnal travelers until they step aside and politely invite it to pass."
+    },
+    {
+      "topic": "Mokumokuren (Eyes in the Screen)",
+      "hint": "Originating in Toriyama Sekien's 1781 yokai scroll, this non-violent haunting manifests as countless staring eyes opening within the holes of neglected paper sliding doors."
+    },
+    {
+      "topic": "Banshee",
+      "hint": "The well-documented Irish spirit whose solitary wailing outside a window heralds imminent demise in traditional families."
+    },
+    {
+      "topic": "Bake-kujira (Ghost Whale)",
+      "hint": "The skeletal phantom whale appearing off the coast accompanied by strange birds and bringing famine to coastal villages."
+    },
+    {
+      "topic": "Tsuchigumo (Earth Spider)",
+      "hint": "Ancient Japanese monstrous cavern-dwelling spider clan documented in historical chronicles like the Kojiki and Heike Monogatari."
+    },
+    {
+      "topic": "Kisaragi Station",
+      "hint": "Internet legend from a 2004 post on 2channel about a train station that does not exist."
+    },
+    {
+      "topic": "The Red Room (Akai Heya)",
+      "hint": "Japanese internet legend of a pop-up window and a red room; documented in 2000s Flash-animation lore."
+    },
+    {
       "topic": "Yotsuya Kaidan (Oiwa)",
       "hint": "Japan's most famous traditional ghost story involving betrayal and a vengeful disfigured spirit."
     },
@@ -114,17 +171,8 @@
       "hint": "Japanese table-turning spirit game, related to Western spirit boards; documented origin in the Meiji era."
     },
     {
-      "topic": "Aka Manto (the red cloak in the bathroom)",
-      "hint": "Japanese school bathroom legend; a voice asks 'red paper or blue paper?'; several documented variants.",
-      "status": "rejected"
-    },
-    {
       "topic": "Kamaitachi",
       "hint": "A classical yōkai trio documented in Edo-period compendiums like Toriyama Sekien's *Gazu Hyakki Yagyō*, depicting wind weasels that harmlessly slice unsuspecting mountain travelers."
-    },
-    {
-      "topic": "Baku",
-      "hint": "A chimerical spirit with roots in Chinese and Japanese folklore recorded in historical texts like the *Wakan Sansai Zue*, traditionally summoned to swallow nightmares but feared for consuming hopes if left unsatisfied."
     },
     {
       "topic": "Ushi-oni",
@@ -160,20 +208,8 @@
       "hint": "First cataloged in Sekien's 1776 'Gazu Hyakki Yagyo', this goblin-like creature stealthily enters old, uncleaned bathhouses at night solely to lick away soap scum and grime."
     },
     {
-      "topic": "Kawauso (The Shape-shifting Otter)",
-      "hint": "Documented in classic Edo-period folklore compilations, these trickster spirits disguise themselves as human townspeople wearing woven hats to buy sake and confuse nighttime travelers."
-    },
-    {
-      "topic": "The Dullahan",
-      "hint": "Documented in Thomas Crofton Croker's 1825 collection of Irish folklore, this headless equestrian carries its own grinning head aloft like a lantern to signal the arrival of the supernatural."
-    },
-    {
       "topic": "Jiangshi (The Hopping Corpse)",
       "hint": "Extensively cataloged in Qing-dynasty scholarly works such as Ji Yun's 'Notes of the Thatched Cottage of Close Reading', this creature moves by hopping due to rigor mortis and seeks out human life energy."
-    },
-    {
-      "topic": "Black Shuck",
-      "hint": "Formally recorded in Abraham Fleming's 1577 parish account 'A Strange and Terrible Wonder', this phantom black hound is a staple of East Anglian folklore that stalks foggy rural crossroads."
     },
     {
       "topic": "Futakuchi-onna",
@@ -186,10 +222,6 @@
     {
       "topic": "Nure-onna",
       "hint": "Illustrated in classical Edo-period scrolls and bestiaries as a serpent-bodied woman with drenched hair haunting shorelines."
-    },
-    {
-      "topic": "Bake-kujira",
-      "hint": "Originating from coastal Shimane prefecture folklore, this ghostly skeletal whale appears on rainy nights accompanied by eerie flocks of seabirds."
     },
     {
       "topic": "Nekomata",
@@ -206,14 +238,6 @@
     {
       "topic": "Kikimora",
       "hint": "Recorded extensively in Slavic ethnography as a malevolent household spirit dwelling behind the stove who causes sleep paralysis and nocturnal chaos."
-    },
-    {
-      "topic": "The Nuckelavee",
-      "hint": "Detailed in 19th-century Orcadian folklore records by Walter Traill Dennison as a dreaded, skinless maritime terror that wilts crops and spreads disease with its breath."
-    },
-    {
-      "topic": "The Púca",
-      "hint": "Documented across centuries of Irish folklore by scholars like Douglas Hyde as a nocturnal, shapeshifting trickster who takes unwary travelers on wild rides."
     }
   ]
 }
