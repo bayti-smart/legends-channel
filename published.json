@@ -756,7 +756,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 83,
+    "views": 85,
     "likes": 8,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 80,
+    "views": 81,
     "likes": 3,
     "comments": 0
   },
@@ -1459,7 +1459,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 103,
+    "views": 104,
     "likes": 5,
     "comments": 0
   },
@@ -1488,7 +1488,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 96,
+    "views": 99,
     "likes": 3,
     "comments": 0
   },
@@ -1519,7 +1519,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 104,
+    "views": 105,
     "likes": 3,
     "comments": 0
   },
@@ -1552,8 +1552,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 950,
-    "likes": 14,
+    "views": 970,
+    "likes": 15,
     "comments": 0
   },
   {
@@ -1578,7 +1578,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 6,
+    "views": 8,
     "likes": 2,
     "comments": 0
   },
@@ -1607,8 +1607,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 32,
-    "likes": 1,
+    "views": 84,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -1638,6 +1638,37 @@
       "eyes",
       "forest",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 166,
+    "likes": 8,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-16",
+    "published_at": "2026-12-16T22:24+00:00",
+    "topic": "The Draugr (Norse Tomb Guardians)",
+    "title": "The Terrifying Norse Legend of the Draugr | Barrow Wight #Shorts",
+    "file": "2026-12-16-the-draugr-norse-tomb-guardians.mp4",
+    "youtube_id": "pZEONh4C5hU",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 75.5,
+    "hook": "Would you step inside an ancient burial mound if you heard slow breathing beneath the frost?",
+    "arts": [
+      "snow",
+      "snow",
+      "snow",
+      "snow",
+      "eyes",
+      "snow",
+      "snow",
+      "snow",
+      "eyes",
+      "snow",
+      "snow"
     ],
     "privacy": "public"
   }
