@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 59,
+    "views": 60,
     "likes": 3,
     "comments": 0
   },
@@ -1488,7 +1488,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 95,
+    "views": 96,
     "likes": 3,
     "comments": 0
   },
@@ -1519,7 +1519,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 101,
+    "views": 104,
     "likes": 3,
     "comments": 0
   },
@@ -1552,7 +1552,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 942,
+    "views": 950,
     "likes": 14,
     "comments": 0
   },
@@ -1578,7 +1578,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 5,
+    "views": 6,
     "likes": 2,
     "comments": 0
   },
@@ -1603,6 +1603,39 @@
       "forest",
       "eyes",
       "forest",
+      "forest",
+      "forest"
+    ],
+    "privacy": "public",
+    "views": 32,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-16",
+    "published_at": "2026-12-16T09:55+00:00",
+    "topic": "The Púca",
+    "title": "The Terrifying Irish Legend of The Púca | Shapeshifting Spirit #Shorts",
+    "file": "2026-12-16-the-p-ca.mp4",
+    "youtube_id": "_cxNQtj5foE",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 75.2,
+    "hook": "Never mount a stray black horse standing alone on a dark country road.",
+    "arts": [
+      "forest",
+      "street_figure",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "eyes",
+      "street_figure",
+      "forest",
+      "forest",
+      "eyes",
       "forest",
       "forest"
     ],
