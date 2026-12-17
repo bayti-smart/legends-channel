@@ -630,7 +630,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 34,
+    "views": 36,
     "likes": 5,
     "comments": 0
   },
@@ -756,7 +756,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 86,
+    "views": 88,
     "likes": 8,
     "comments": 0
   },
@@ -815,7 +815,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 14,
+    "views": 15,
     "likes": 4,
     "comments": 0
   },
@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 210,
+    "views": 211,
     "likes": 7,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 85,
+    "views": 86,
     "likes": 6,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1075,
+    "views": 1076,
     "likes": 26,
     "comments": 2
   },
@@ -1273,7 +1273,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 31,
+    "views": 32,
     "likes": 4,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 6,
+    "views": 8,
     "likes": 3,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 81,
+    "views": 83,
     "likes": 3,
     "comments": 0
   },
@@ -1552,9 +1552,9 @@
       "street"
     ],
     "privacy": "public",
-    "views": 974,
-    "likes": 15,
-    "comments": 0
+    "views": 1183,
+    "likes": 16,
+    "comments": 1
   },
   {
     "date": "2026-12-15",
@@ -1578,7 +1578,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 8,
+    "views": 10,
     "likes": 2,
     "comments": 0
   },
@@ -1607,8 +1607,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 86,
-    "likes": 3,
+    "views": 99,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1640,8 +1640,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 166,
-    "likes": 8,
+    "views": 175,
+    "likes": 9,
     "comments": 0
   },
   {
@@ -1671,7 +1671,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 60,
+    "views": 103,
     "likes": 3,
     "comments": 0
   },
@@ -1701,6 +1701,35 @@
       "eyes",
       "forest",
       "shrine",
+      "forest"
+    ],
+    "privacy": "public",
+    "views": 64,
+    "likes": 3,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-17",
+    "published_at": "2026-12-17T19:18+00:00",
+    "topic": "The Jersey Devil",
+    "title": "The Terrifying Legend of The Jersey Devil | Pine Barrens Cryptid #Shorts",
+    "file": "2026-12-17-the-jersey-devil.mp4",
+    "youtube_id": "H1s0Vj1vNu8",
+    "voice": "am_onyx",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 62.5,
+    "hook": "If your car stalls along the New Jersey Pine Barrens, never look up into the trees.",
+    "arts": [
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "eyes",
+      "forest",
       "forest"
     ],
     "privacy": "public"
