@@ -756,7 +756,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 88,
+    "views": 92,
     "likes": 8,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 85,
+    "views": 86,
     "likes": 3,
     "comments": 0
   },
@@ -1488,7 +1488,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 99,
+    "views": 100,
     "likes": 3,
     "comments": 0
   },
@@ -1552,7 +1552,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 1183,
+    "views": 1185,
     "likes": 16,
     "comments": 1
   },
@@ -1607,7 +1607,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 99,
+    "views": 100,
     "likes": 4,
     "comments": 0
   },
@@ -1640,8 +1640,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 179,
-    "likes": 9,
+    "views": 188,
+    "likes": 10,
     "comments": 0
   },
   {
@@ -1671,8 +1671,8 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 107,
-    "likes": 3,
+    "views": 110,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1704,8 +1704,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 69,
-    "likes": 3,
+    "views": 71,
+    "likes": 4,
     "comments": 0
   },
   {
@@ -1733,7 +1733,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 28,
+    "views": 34,
     "likes": 1,
     "comments": 0
   },
@@ -1762,6 +1762,39 @@
       "shrine",
       "street_figure",
       "street"
+    ],
+    "privacy": "public",
+    "views": 9,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-18",
+    "published_at": "2026-12-18T19:29+00:00",
+    "topic": "Tenome",
+    "title": "The Terrifying Legend of Tenome | Japanese Hand-Eyed Yokai #Shorts",
+    "file": "2026-12-18-tenome.mp4",
+    "youtube_id": "C3BWXAwXaDo",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "long",
+    "scenes": 13,
+    "duration_s": 96.4,
+    "hook": "Never take an outstretched hand when walking a lonely trail at night, for some say wandering spirits linger in the dark.",
+    "arts": [
+      "forest",
+      "street_figure",
+      "street_figure",
+      "street_figure",
+      "forest",
+      "eyes",
+      "forest",
+      "shrine",
+      "shrine",
+      "shrine",
+      "shrine",
+      "street_figure",
+      "shrine"
     ],
     "privacy": "public"
   }
