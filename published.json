@@ -535,7 +535,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 153,
+    "views": 154,
     "likes": 3,
     "comments": 0
   },
@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 93,
+    "views": 94,
     "likes": 3,
     "comments": 0
   },
@@ -875,7 +875,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 32,
+    "views": 34,
     "likes": 5,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1076,
+    "views": 1077,
     "likes": 26,
     "comments": 2
   },
@@ -1302,7 +1302,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 144,
+    "views": 145,
     "likes": 6,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 83,
+    "views": 85,
     "likes": 3,
     "comments": 0
   },
@@ -1640,7 +1640,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 175,
+    "views": 179,
     "likes": 9,
     "comments": 0
   },
@@ -1671,7 +1671,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 103,
+    "views": 107,
     "likes": 3,
     "comments": 0
   },
@@ -1704,7 +1704,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 64,
+    "views": 69,
     "likes": 3,
     "comments": 0
   },
@@ -1731,6 +1731,37 @@
       "eyes",
       "forest",
       "forest"
+    ],
+    "privacy": "public",
+    "views": 28,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-18",
+    "published_at": "2026-12-18T01:27+00:00",
+    "topic": "Mikoshi-nyudo",
+    "title": "The Terrifying Legend of Mikoshi-Nyudo, the Growing Yokai #Shorts",
+    "file": "2026-12-18-mikoshi-nyudo.mp4",
+    "youtube_id": "J7mWDn2OlMM",
+    "voice": "am_onyx",
+    "hook_style": "question",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 73.9,
+    "hook": "What would you do if a shadowy monk on a lonely road grew taller the higher you looked?",
+    "arts": [
+      "street_figure",
+      "street",
+      "street_figure",
+      "shrine",
+      "street",
+      "eyes",
+      "forest",
+      "street",
+      "shrine",
+      "street_figure",
+      "street"
     ],
     "privacy": "public"
   }
