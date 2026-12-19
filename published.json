@@ -694,7 +694,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 94,
+    "views": 96,
     "likes": 3,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 60,
+    "views": 64,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 215,
+    "views": 217,
     "likes": 5,
     "comments": 1
   },
@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 129,
+    "views": 130,
     "likes": 7,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1077,
+    "views": 1083,
     "likes": 26,
     "comments": 2
   },
@@ -1273,7 +1273,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 32,
+    "views": 33,
     "likes": 4,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 8,
+    "views": 9,
     "likes": 3,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 86,
+    "views": 90,
     "likes": 3,
     "comments": 0
   },
@@ -1459,7 +1459,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 104,
+    "views": 105,
     "likes": 5,
     "comments": 0
   },
@@ -1552,7 +1552,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 1185,
+    "views": 1186,
     "likes": 16,
     "comments": 1
   },
@@ -1640,7 +1640,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 188,
+    "views": 195,
     "likes": 10,
     "comments": 0
   },
@@ -1671,7 +1671,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 110,
+    "views": 111,
     "likes": 4,
     "comments": 0
   },
@@ -1704,8 +1704,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 71,
-    "likes": 4,
+    "views": 76,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -1733,7 +1733,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 34,
+    "views": 36,
     "likes": 1,
     "comments": 0
   },
@@ -1764,8 +1764,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 9,
-    "likes": 0,
+    "views": 11,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -1794,6 +1794,35 @@
       "shrine",
       "shrine",
       "street_figure",
+      "shrine"
+    ],
+    "privacy": "public",
+    "views": 15,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-19",
+    "published_at": "2026-12-19T18:39+00:00",
+    "topic": "Dorotabo",
+    "title": "The Terrifying Legend of Dorotabo | Japan's Mud Ghost #Shorts",
+    "file": "2026-12-19-dorotabo.mp4",
+    "youtube_id": "m3BjGFM8UPY",
+    "voice": "am_onyx",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 59.3,
+    "hook": "Never walk alone beside an abandoned rice field when the moon is full.",
+    "arts": [
+      "forest",
+      "shrine",
+      "forest",
+      "shrine",
+      "forest",
+      "eyes",
+      "forest",
+      "forest",
       "shrine"
     ],
     "privacy": "public"
