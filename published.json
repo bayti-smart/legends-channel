@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1083,
+    "views": 1084,
     "likes": 26,
     "comments": 2
   },
@@ -1552,7 +1552,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 1186,
+    "views": 1185,
     "likes": 16,
     "comments": 1
   },
@@ -1671,7 +1671,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 111,
+    "views": 110,
     "likes": 4,
     "comments": 0
   },
@@ -1764,8 +1764,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 11,
-    "likes": 1,
+    "views": 13,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 15,
+    "views": 16,
     "likes": 1,
     "comments": 0
   },
@@ -1824,6 +1824,37 @@
       "forest",
       "forest",
       "shrine"
+    ],
+    "privacy": "public",
+    "views": 54,
+    "likes": 3,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-20",
+    "published_at": "2026-12-20T00:16+00:00",
+    "topic": "Wanyudo",
+    "title": "The Terrifying Legend of Wanyūdō: The Soultaker Wheel #Shorts",
+    "file": "2026-12-20-wanyudo.mp4",
+    "youtube_id": "FktZKSmPaJs",
+    "voice": "bm_george",
+    "hook_style": "mystery",
+    "length": "medium",
+    "scenes": 11,
+    "duration_s": 66.4,
+    "hook": "If you hear heavy wooden wheels burning outside your home at night, stay far away.",
+    "arts": [
+      "street",
+      "street_figure",
+      "eyes",
+      "street_figure",
+      "street",
+      "eyes",
+      "shrine",
+      "shrine",
+      "eyes",
+      "street_figure",
+      "street"
     ],
     "privacy": "public"
   }
