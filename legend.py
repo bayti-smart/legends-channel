@@ -399,6 +399,38 @@ def finish(img, C, si, fi, t, dur, sc):
     return img
 
 
+
+def draw_seal(img, text, t, dur):
+    """Final-scene 'hanko' seal: slams onto the picture, a bell shakes inside. An in-story mark, never a direct request."""
+    t0 = max(dur - 2.7, 0.5)
+    if t < t0:
+        return
+    k = t - t0
+    land = min(k / 0.16, 1.0); e = 1 - (1 - land) ** 3
+    scale = 2.0 - 1.0 * e + (0.03 * math.sin(k * 5) if k > 0.5 else 0.0); alpha = min(k / 0.10, 1.0)
+    S = 560; lay = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.ellipse([6, 6, S - 6, S - 6], fill=(238, 231, 223, 246), outline=(196, 16, 24, 255), width=16)
+    d.ellipse([44, 44, S - 44, S - 44], outline=(196, 16, 24, 255), width=5)
+    bell = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); b = ImageDraw.Draw(bell)
+    b.ellipse([38, 20, 122, 104], fill=(196, 16, 24, 255)); b.polygon([(38, 62), (122, 62), (140, 118), (20, 118)], fill=(196, 16, 24, 255))
+    b.rounded_rectangle([14, 112, 146, 128], radius=8, fill=(196, 16, 24, 255)); b.ellipse([66, 124, 94, 152], fill=(196, 16, 24, 255)); b.ellipse([72, 4, 88, 20], fill=(196, 16, 24, 255))
+    bell = bell.rotate(8 * math.sin(k * 16) * (1.0 if k > 0.16 else 0.0), resample=Image.BICUBIC, center=(80, 12))
+    lay.alpha_composite(bell, (S // 2 - 80, 92))
+    f1, f2 = MR.font(_CTX["font"], 66), MR.font(_CTX["font"], 78)
+    d.text((S // 2, 330), "NEXT LEGEND", font=f1, fill=(196, 16, 24, 255), anchor="mm")
+    d.line([(120, 372), (S - 120, 372)], fill=(196, 16, 24, 255), width=4)
+    d.text((S // 2, 432), "TOMORROW", font=f2, fill=(196, 16, 24, 255), anchor="mm")
+    lay = lay.rotate(-9, resample=Image.BICUBIC, expand=True)
+    w = max(int(lay.width * scale), 8); lay = lay.resize((w, w), Image.LANCZOS)
+    lay.putalpha(lay.getchannel("A").point(lambda v: int(v * alpha)))
+    cy = int(H * 0.30)
+    if 0 < k < 0.5:
+        r = 140 + 700 * min(k / 0.5, 1.0); a_ = int(120 * (1 - k / 0.5)); ring = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(ring).ellipse([W // 2 - r, cy - r, W // 2 + r, cy + r], outline=(196, 16, 24, a_), width=10)
+        img.paste(ring, (0, 0), ring)
+    paste_center(img, lay, W // 2, cy)
+
+
 def compose(si, fi):
     C = _CTX
     sc, info = C["scenes"][si], C["infos"][si]
@@ -439,6 +471,8 @@ def compose(si, fi):
         draw_arrow(img, ax * W, ay * H, aa, t)
     if sc.get("title"):
         draw_title(img, sc["title"], sc.get("title_y", .17), t, size=sc.get("title_size", 170), jitter=1.0 if sc.get("scare") else 0.0)
+    if sc.get("seal"):
+        draw_seal(img, sc["seal"], t, dur)
     MR.draw_caption(ImageDraw.Draw(img), info["words"], t, C["font"], 100, False, True, si, y=1580, color="#FF2A2A")
     return img
 

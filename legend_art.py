@@ -507,6 +507,52 @@ def art_snow(seed=10):
     return img, {"eyes": eyes, "hot": (fx, hy)}
 
 
+def art_kimono(seed=14):
+    """Ending scene: a woman in a black kimono under a blood-red moon, a thin blade glinting in her hand (implied threat, no blood)."""
+    rnd = random.Random(seed)
+    img = grad("#1C0407", "#040102")
+    glow(img, .5 * CW, .29 * CH, 260, (170, 20, 20), .9, blur=200)
+    d = ImageDraw.Draw(img)
+    mx, my, mr = .5 * CW, .29 * CH, .21 * CW
+    d.ellipse([mx - mr, my - mr, mx + mr, my + mr], fill="#A31212", outline="#000000", width=6)
+    for k in range(4):
+        yy = my - mr * .5 + k * mr * .38
+        d.polygon([(mx - mr, yy), (mx + mr, yy + mr * .05), (mx + mr, yy + mr * .12), (mx - mr, yy + mr * .08)], fill="#2A0508")
+    for k in range(16):
+        x = rnd.choice((rnd.uniform(0, .26), rnd.uniform(.74, 1.0))) * CW
+        w = rnd.uniform(10, 24)
+        d.polygon([(x - w, 0), (x + w, 0), (x + w * .8, CH), (x - w * .8, CH)], fill="#050203", outline="#000000")
+        for j in range(8):
+            yy = rnd.uniform(.05, .95) * CH
+            d.rectangle([x - w * 1.25, yy, x + w * 1.25, yy + 10], fill="#12060A")
+    fx, fy, fh = .5 * CW, .88 * CH, .50 * CH
+    hy, hr = fy - fh * .86, fh * .056
+    d.polygon([(fx - fh * .12, fy - fh * .78), (fx + fh * .12, fy - fh * .78), (fx + fh * .27, fy), (fx - fh * .27, fy)], fill="#0A0B14", outline="#000000")
+    d.polygon([(fx - fh * .14, fy - fh * .77), (fx - fh * .36, fy - fh * .34), (fx - fh * .22, fy - fh * .26), (fx - fh * .08, fy - fh * .58)], fill="#0A0B14", outline="#000000")
+    d.polygon([(fx + fh * .14, fy - fh * .77), (fx + fh * .36, fy - fh * .34), (fx + fh * .22, fy - fh * .26), (fx + fh * .08, fy - fh * .58)], fill="#0A0B14", outline="#000000")
+    d.polygon([(fx - fh * .15, fy - fh * .50), (fx + fh * .15, fy - fh * .50), (fx + fh * .17, fy - fh * .40), (fx - fh * .17, fy - fh * .40)], fill="#8E0F12", outline="#000000")
+    d.line([(fx - hr * .9, fy - fh * .79), (fx, fy - fh * .60)], fill="#D8D8E0", width=5)
+    d.line([(fx + hr * .9, fy - fh * .79), (fx, fy - fh * .60)], fill="#D8D8E0", width=5)
+    d.polygon([(fx - hr * 1.5, hy - hr * .7), (fx, hy - hr * 1.5), (fx + hr * 1.5, hy - hr * .7), (fx + hr * 1.9, hy + hr * 9),
+               (fx + hr * 1.1, hy + hr * 8.4), (fx + hr * .9, hy), (fx - hr * .9, hy), (fx - hr * 1.1, hy + hr * 8.4), (fx - hr * 1.9, hy + hr * 9)], fill="#010102")
+    d.ellipse([fx - hr, hy - hr * .9, fx + hr, hy + hr * 1.1], fill="#EEE9EA")
+    d.polygon([(fx - hr * 1.1, hy - hr * .95), (fx - hr * .1, hy - hr * .3), (fx - hr * .2, hy + hr * .15), (fx - hr * 1.05, hy - hr * .35)], fill="#010102")
+    eyes = [(fx - hr * .38, hy + hr * .10), (fx + hr * .40, hy + hr * .08)]
+    for ex, ey in eyes:
+        glow(img, ex, ey, 14, (230, 20, 20), 1.0, blur=14)
+    d = ImageDraw.Draw(img)
+    for ex, ey in eyes:
+        d.ellipse([ex - 8, ey - 4, ex + 8, ey + 4], fill="#FF2A2A")
+    hx, hy0 = fx + fh * .31, fy - fh * .32
+    d.ellipse([hx - 17, hy0 - 15, hx + 17, hy0 + 17], fill="#EEE9EA", outline="#000000", width=3)
+    d.polygon([(hx - 11, hy0 + 14), (hx + 11, hy0 + 14), (hx + 5, hy0 + fh * .25), (hx - 2, hy0 + fh * .28)], fill="#D6DBE6", outline="#000000", width=3)
+    d.line([(hx - 3, hy0 + 22), (hx + 2, hy0 + fh * .24)], fill="#FFFFFF", width=4)
+    glow(img, hx, hy0 + fh * .13, 30, (255, 255, 255), .7, blur=34)
+    fog(img, .70, .95, .38, seed, color=(110, 24, 28))
+    hatch(img, alpha=26)
+    return img, {"eyes": eyes, "hot": (fx, hy)}
+
+
 def art_shrine(seed=11):
     rnd = random.Random(seed)
     img = grad("#05100E", "#1E3A36")
@@ -555,7 +601,7 @@ def art_shrine(seed=11):
 
 
 ARTS = {"school": art_school, "corridor": art_corridor, "bathroom": art_bathroom, "stall": art_stall,
-        "eyes": art_eyes, "girl": art_girl, "forest": art_forest, "mask": art_mask, "street": art_street, "snow": art_snow, "shrine": art_shrine}
+        "eyes": art_eyes, "girl": art_girl, "forest": art_forest, "mask": art_mask, "street": art_street, "snow": art_snow, "shrine": art_shrine, "kimono": art_kimono}
 
 
 def make_art(name, seed=1):

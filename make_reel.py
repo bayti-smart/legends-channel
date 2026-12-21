@@ -1273,8 +1273,7 @@ Hard content rules: never describe harm to children, never mention eating people
 Production rules: choose arts that fit the real setting of the legend (do NOT use school or bathroom arts for a legend that is not set in a school). Put "sfx" on at least 5 scenes (knock only when someone knocks), add a "label" or "arrow" on at least 3 scenes, exactly one scene with "scare": true, a different "camera" in neighbouring scenes, and a "title" only on the hook scene and the scare scene. Narration must sound like a storyteller, not an encyclopedia: short sentences, second person (you), ONE continuous story with rising tension. Never list regions, prefectures or dates, and never start two consecutive scenes with the same words.
 Rules: about {n} scenes. Scene 1 is a hook that creates dread in one sentence ("Never knock on the third stall."). Tell the legend in escalating beats,
 mention that versions differ, and only use facts you are sure about (name places, dates and rules only if well documented).
-No gore, no real tragedies, no self-harm. Dread comes from atmosphere and suggestion. Last scene is a short call to action ("Follow for the next legend").
-Final scene may use "collage": true with "panels": [{{"art": "...", "label": "..."}}, x3] and "title": "LEGENDS"."""
+No gore, no real tragedies, no self-harm. Dread comes from atmosphere and suggestion. The last scene is the ENDING described in the ENDING RULE (art "kimono"); never write a call to action."""
 
 
 def main_gen(a):

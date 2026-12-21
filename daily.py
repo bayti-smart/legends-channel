@@ -245,6 +245,32 @@ SCRIPT:
 """
 
 
+STALE_OPENERS = ("have you ever", "never ", "do not", "don't ", "if you hear")
+
+NEW_RULES = """
+
+HOOK RULES (most important): the first scene's text must be a concrete, personal, specific situation the viewer could be in TONIGHT (for example: playing hide-and-seek alone, a shadow on the ceiling while asleep, a red pop-up on a screen, a stranger in the elevator, a phone call at 3 AM), in second person, at most 12 words, plus an on-screen title of at most 3 words. Do not use generic scenery (dark woods, thick mist, cold wind, abandoned places). Never start with 'Have you ever', 'Never', 'Do not' or 'If you hear'. Openings of recent videos that you must NOT resemble: @@AVOID@@.
+ENDING RULE: the final scene shows a woman in a kimono (art "kimono"); its text is ONE eerie line of at most 9 words that echoes the first words of scene 1 so the video loops; it NEVER asks anyone to follow, subscribe, like or comment.
+LENGTH: total narration 85 to 115 words (about 45 to 55 seconds).
+META TITLE RULE: at most 60 characters, curiosity-driven and built around the concrete situation (for example 'Never Play Hide-and-Seek Alone At 3 AM'); it must not start with 'The Terrifying' or 'The Legend of'; no hashtags.
+"""
+
+
+def hook_problem(spec, recent):
+    """Return a reason when the opening line repeats the channel's usual patterns, else ''."""
+    first = (spec.get("scenes") or [{}])[0].get("text", "") or ""
+    words = re.findall(r"[a-z']+", first.lower())
+    if first.lower().strip().startswith(STALE_OPENERS):
+        return "it starts with a stale opener (Have you ever / Never / Do not / If you hear)"
+    key = " ".join(words[:3])
+    for r in (recent or [])[-8:]:
+        if key and key == " ".join(re.findall(r"[a-z']+", (r or "").lower())[:3]):
+            return "its first three words match a recent video"
+    if len(words) > 16:
+        return "the hook is longer than 16 words"
+    return ""
+
+
 def sanitize(spec, narrator):
     spec["mode"] = "legend"
     spec["lang"] = "en"
@@ -270,7 +296,7 @@ def sanitize(spec, narrator):
             if sc.get("camera") not in legend.MODES:
                 sc["camera"] = "creep"
         sc["sfx"] = [s for s in (sc.get("sfx") or []) if isinstance(s, str) and s in VALID_SFX]
-        for k in ("title", "label", "tag"):
+        for k in ("title", "label", "tag", "seal"):
             if sc.get(k):
                 sc[k] = str(sc[k])[:26]
         ar = sc.get("arrow")
@@ -290,16 +316,38 @@ def sanitize(spec, narrator):
         out.append(sc)
     if not 6 <= len(out) <= 16:
         raise ValueError(f"script has {len(out)} usable scenes")
+    # ending (owner decision 2026-12-01): kimono silhouette + hanko seal, never a direct 'follow/subscribe' request
+    for sc in out[:-1]:
+        sc.pop("seal", None)
+        if sc.get("art") == "kimono":
+            sc["art"] = ART_CYCLE[len(sc["text"]) % len(ART_CYCLE)]
+    last = out[-1]
+    for k in ("collage", "panels"):
+        last.pop(k, None)
+    last.update(art="kimono", seal="NEXT LEGEND TOMORROW")
+    if last.get("camera") not in legend.MODES:
+        last["camera"] = "creep"
+    if re.search(r"\b(follow|subscribe|like|comment|share)\b", last["text"], re.I):
+        last["text"] = "Tomorrow, another one finds you."
     spec["scenes"] = out
     return spec
 
 
-def generate_script(topic, scenes, narrator, sources_text="", perf="", style="question", guidance=""):
-    prompt = (mr.GEN_LEGEND_PROMPT.format(topic=f"{topic['topic']}", n=scenes)
-              + EXTRA.format(hint=topic.get("hint", ""), perf=perf or "no data yet", style=HOOK_STYLES[style], guidance=guidance or "none yet")
-              + ("\n\nSOURCE MATERIAL - base every factual claim on this text (or on widely known common knowledge). "
-                 "Do not invent dates, names, places or numbers that are not here:\n" + sources_text if sources_text else ""))
-    return sanitize(extract_json(llm(prompt)), narrator)
+def generate_script(topic, scenes, narrator, sources_text="", perf="", style="question", guidance="", avoid_openings=None):
+    base = (mr.GEN_LEGEND_PROMPT.format(topic=f"{topic['topic']}", n=scenes)
+            + EXTRA.format(hint=topic.get("hint", ""), perf=perf or "no data yet", style=HOOK_STYLES[style], guidance=guidance or "none yet")
+            + NEW_RULES.replace("@@AVOID@@", "; ".join(f'"{(a or "")[:60]}"' for a in (avoid_openings or [])[-10:]) or "none")
+            + ("\n\nSOURCE MATERIAL - base every factual claim on this text (or on widely known common knowledge). "
+               "Do not invent dates, names, places or numbers that are not here:\n" + sources_text if sources_text else ""))
+    feedback, spec = "", None
+    for attempt in range(3):
+        spec = sanitize(extract_json(llm(base + feedback)), narrator)
+        why = hook_problem(spec, avoid_openings)
+        if not why:
+            return spec
+        print(f"  hook rejected ({why}); retry {attempt + 1}", flush=True)
+        feedback = f"\n\nYour previous opening was rejected because {why}. Write a completely different opening line."
+    return spec
 
 
 def factcheck(spec, narrator, sources_text=""):
@@ -324,6 +372,7 @@ def build_meta(spec, topic, sources):
         desc += "\n\nSources:\n" + "\n".join(sources)
     desc += "\n\nIllustrated and narrated with AI tools.\n" + " ".join(BASE_TAGS)
     cap = str(m.get("tiktok_caption") or f"{title} #urbanlegends #folklore #horror #fyp")[:300]
+    title = re.sub(r"\s*#\w+", "", title).strip(" |-")
     return title + " #Shorts", desc, tags, cap
 
 
@@ -364,10 +413,10 @@ def run(a):
     topics, published = load(TOPICS, {"queue": []}), load(PUBLISHED, [])
     today = datetime.date.today().isoformat()
     playbook = load(PLAYBOOK, {})
-    voices = [v.strip() for v in os.environ.get("DAILY_VOICES", "am_onyx,bm_george").split(",") if v.strip()]
+    voices = [v.strip() for v in os.environ.get("DAILY_VOICES", "bm_george").split(",") if v.strip()]
     narrator = weighted_choice(voices, playbook.get("voice_weights"))
     hook_style = weighted_choice(HOOK_STYLES, playbook.get("hook_weights"))
-    length = weighted_choice(LENGTHS, playbook.get("length_weights"))
+    _len_env = os.environ.get("DAILY_LENGTH", "short"); length = _len_env if _len_env in LENGTHS else weighted_choice(LENGTHS, playbook.get("length_weights"))
     n_scenes = a.scenes if a.scenes else LENGTHS[length]
     print(f"› experiment: voice={narrator} hook={hook_style} length={length}({n_scenes} scenes)")
     spec = None
@@ -391,7 +440,7 @@ def run(a):
                 sources_text, sources = gather_sources(topic["topic"])
                 if not sources_text.strip():
                     raise Rejected("no reliable source text found for this topic")
-                spec = generate_script(topic, n_scenes, narrator, sources_text, perf, hook_style, playbook.get("guidance", ""))
+                spec = generate_script(topic, n_scenes, narrator, sources_text, perf, hook_style, playbook.get("guidance", ""), avoid_openings=[p.get("hook", "") for p in published[-10:]])
                 spec, issues = factcheck(spec, narrator, sources_text)
                 break
             except Rejected as e:
