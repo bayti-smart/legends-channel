@@ -756,7 +756,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 93,
+    "views": 94,
     "likes": 8,
     "comments": 0
   },
@@ -846,7 +846,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 61,
+    "views": 62,
     "likes": 2,
     "comments": 0
   },
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 105,
+    "views": 107,
     "likes": 6,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 218,
+    "views": 220,
     "likes": 5,
     "comments": 1
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 87,
+    "views": 88,
     "likes": 6,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1086,
+    "views": 1088,
     "likes": 26,
     "comments": 2
   },
@@ -1552,9 +1552,9 @@
       "street"
     ],
     "privacy": "public",
-    "views": 1185,
-    "likes": 16,
-    "comments": 1
+    "views": 1186,
+    "likes": 17,
+    "comments": 2
   },
   {
     "date": "2026-12-15",
@@ -1640,7 +1640,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 197,
+    "views": 198,
     "likes": 10,
     "comments": 0
   },
@@ -1733,8 +1733,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 36,
-    "likes": 1,
+    "views": 37,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -1826,7 +1826,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 70,
+    "views": 71,
     "likes": 3,
     "comments": 0
   },
@@ -1857,8 +1857,8 @@
       "street"
     ],
     "privacy": "public",
-    "views": 288,
-    "likes": 5,
+    "views": 305,
+    "likes": 6,
     "comments": 0
   },
   {
@@ -1884,6 +1884,35 @@
       "eyes",
       "shrine",
       "shrine"
+    ],
+    "privacy": "public",
+    "views": 453,
+    "likes": 4,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-21",
+    "published_at": "2026-12-21T00:53+00:00",
+    "topic": "Gozu (Cow Head)",
+    "title": "The Forbidden Story You Cannot Remember | Gozu Urban Legend #Shorts",
+    "file": "2026-12-21-gozu-cow-head.mp4",
+    "youtube_id": "uLgC2wrQPUk",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 63.9,
+    "hook": "This is the one Japanese story that no living person is allowed to remember.",
+    "arts": [
+      "shrine",
+      "street_figure",
+      "street",
+      "forest",
+      "forest",
+      "shrine",
+      "eyes",
+      "street",
+      "street_figure"
     ],
     "privacy": "public"
   }
