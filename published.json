@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 220,
+    "views": 221,
     "likes": 5,
     "comments": 1
   },
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 38,
+    "views": 39,
     "likes": 3,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1088,
+    "views": 1087,
     "likes": 26,
     "comments": 2
   },
@@ -1302,7 +1302,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 147,
+    "views": 146,
     "likes": 6,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 13,
+    "views": 12,
     "likes": 3,
     "comments": 0
   },
@@ -1364,7 +1364,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 31,
+    "views": 30,
     "likes": 4,
     "comments": 0
   },
@@ -1552,7 +1552,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 1185,
+    "views": 1186,
     "likes": 17,
     "comments": 2
   },
@@ -1578,7 +1578,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 11,
+    "views": 12,
     "likes": 3,
     "comments": 0
   },
@@ -1607,8 +1607,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 104,
-    "likes": 5,
+    "views": 105,
+    "likes": 6,
     "comments": 0
   },
   {
@@ -1671,7 +1671,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 112,
+    "views": 110,
     "likes": 6,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 28,
+    "views": 29,
     "likes": 5,
     "comments": 0
   },
@@ -1826,7 +1826,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 77,
+    "views": 78,
     "likes": 5,
     "comments": 0
   },
@@ -1886,8 +1886,8 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 451,
-    "likes": 6,
+    "views": 456,
+    "likes": 7,
     "comments": 0
   },
   {
@@ -1915,8 +1915,34 @@
       "street_figure"
     ],
     "privacy": "public",
-    "views": 26,
+    "views": 22,
     "likes": 4,
     "comments": 0
+  },
+  {
+    "date": "2026-12-21",
+    "published_at": "2026-12-21T22:14+00:00",
+    "topic": "Aka Manto (Red Cape)",
+    "title": "The Unspoken Rule of the Last Bathroom Stall #Shorts",
+    "file": "2026-12-21-aka-manto-red-cape.mp4",
+    "youtube_id": "eTUKjOp9_10",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 45.3,
+    "hook": "You lock yourself inside the last school bathroom stall tonight.",
+    "arts": [
+      "stall",
+      "bathroom_empty",
+      "corridor_figure",
+      "mask",
+      "stall",
+      "eyes",
+      "corridor",
+      "school",
+      "kimono"
+    ],
+    "privacy": "public"
   }
 ]
