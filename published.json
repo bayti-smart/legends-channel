@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 65,
+    "views": 67,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 221,
+    "views": 222,
     "likes": 5,
     "comments": 1
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 89,
+    "views": 90,
     "likes": 6,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1087,
+    "views": 1088,
     "likes": 26,
     "comments": 2
   },
@@ -1302,7 +1302,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 146,
+    "views": 147,
     "likes": 6,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 13,
+    "views": 15,
     "likes": 3,
     "comments": 0
   },
@@ -1488,7 +1488,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 100,
+    "views": 103,
     "likes": 4,
     "comments": 0
   },
@@ -1552,7 +1552,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 1186,
+    "views": 1187,
     "likes": 17,
     "comments": 2
   },
@@ -1640,8 +1640,8 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 198,
-    "likes": 11,
+    "views": 200,
+    "likes": 12,
     "comments": 0
   },
   {
@@ -1704,7 +1704,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 78,
+    "views": 79,
     "likes": 7,
     "comments": 0
   },
@@ -1733,7 +1733,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 37,
+    "views": 38,
     "likes": 4,
     "comments": 0
   },
@@ -1826,7 +1826,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 78,
+    "views": 77,
     "likes": 5,
     "comments": 0
   },
@@ -1857,7 +1857,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 313,
+    "views": 312,
     "likes": 7,
     "comments": 0
   },
@@ -1886,7 +1886,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 457,
+    "views": 456,
     "likes": 7,
     "comments": 0
   },
@@ -1915,7 +1915,7 @@
       "street_figure"
     ],
     "privacy": "public",
-    "views": 25,
+    "views": 26,
     "likes": 5,
     "comments": 0
   },
@@ -1944,8 +1944,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 13,
-    "likes": 0,
+    "views": 30,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -1970,6 +1970,35 @@
       "street_figure",
       "eyes",
       "forest",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 5,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T20:36+00:00",
+    "topic": "Red Room Curse",
+    "title": "When This Red Pop-Up Appears On Your Screen #Shorts",
+    "file": "2026-12-22-red-room-curse.mp4",
+    "youtube_id": "1kAkAa5gnRg",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 57.2,
+    "hook": "Legend warns of a crimson pop-up window appearing without warning late at night.",
+    "arts": [
+      "eyes",
+      "corridor",
+      "eyes",
+      "street",
+      "eyes",
+      "mask",
+      "eyes",
+      "eyes",
       "kimono"
     ],
     "privacy": "public"
