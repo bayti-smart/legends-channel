@@ -756,7 +756,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 95,
+    "views": 97,
     "likes": 8,
     "comments": 0
   },
@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 108,
+    "views": 111,
     "likes": 6,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 12,
+    "views": 13,
     "likes": 3,
     "comments": 0
   },
@@ -1857,7 +1857,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 310,
+    "views": 313,
     "likes": 7,
     "comments": 0
   },
@@ -1886,7 +1886,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 456,
+    "views": 457,
     "likes": 7,
     "comments": 0
   },
@@ -1915,8 +1915,8 @@
       "street_figure"
     ],
     "privacy": "public",
-    "views": 22,
-    "likes": 4,
+    "views": 25,
+    "likes": 5,
     "comments": 0
   },
   {
@@ -1941,6 +1941,35 @@
       "eyes",
       "corridor",
       "school",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 13,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T03:06+00:00",
+    "topic": "Inunaki Village",
+    "title": "Never Answer a Ringing Phone Booth on a Dark Mountain #Shorts",
+    "file": "2026-12-22-inunaki-village.mp4",
+    "youtube_id": "nP9DJ879GDk",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 60.3,
+    "hook": "Near Inunaki Bridge, a solitary glass phone booth rings in the dead of night.",
+    "arts": [
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "shrine",
+      "street_figure",
+      "eyes",
+      "forest",
       "kimono"
     ],
     "privacy": "public"
