@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 130,
+    "views": 131,
     "likes": 7,
     "comments": 0
   },
@@ -1426,7 +1426,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 173,
+    "views": 174,
     "likes": 13,
     "comments": 0
   },
@@ -1552,7 +1552,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 1187,
+    "views": 1188,
     "likes": 17,
     "comments": 2
   },
@@ -1944,7 +1944,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 30,
+    "views": 32,
     "likes": 2,
     "comments": 0
   },
@@ -1999,6 +1999,35 @@
       "mask",
       "eyes",
       "eyes",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 40,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-23",
+    "published_at": "2026-12-23T01:56+00:00",
+    "topic": "Abura-sumashi",
+    "title": "What Answers When You Speak Into the Woods Tonight #Shorts",
+    "file": "2026-12-23-abura-sumashi.mp4",
+    "youtube_id": "4cLtuYjg4ZQ",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 58.2,
+    "hook": "A cold stillness falls over the winding Kusazumigoe pass at nightfall.",
+    "arts": [
+      "forest",
+      "shrine",
+      "forest",
+      "shrine",
+      "forest",
+      "forest",
+      "eyes",
+      "street_figure",
       "kimono"
     ],
     "privacy": "public"
