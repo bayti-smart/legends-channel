@@ -905,7 +905,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 111,
+    "views": 113,
     "likes": 6,
     "comments": 0
   },
@@ -936,7 +936,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 67,
+    "views": 68,
     "likes": 3,
     "comments": 0
   },
@@ -967,7 +967,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 222,
+    "views": 224,
     "likes": 5,
     "comments": 1
   },
@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 131,
+    "views": 132,
     "likes": 7,
     "comments": 0
   },
@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1088,
+    "views": 1091,
     "likes": 26,
     "comments": 2
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 15,
+    "views": 16,
     "likes": 3,
     "comments": 0
   },
@@ -1364,7 +1364,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 30,
+    "views": 33,
     "likes": 4,
     "comments": 0
   },
@@ -1607,7 +1607,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 105,
+    "views": 107,
     "likes": 6,
     "comments": 0
   },
@@ -1640,7 +1640,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 200,
+    "views": 201,
     "likes": 12,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 29,
+    "views": 34,
     "likes": 5,
     "comments": 0
   },
@@ -1857,7 +1857,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 312,
+    "views": 314,
     "likes": 7,
     "comments": 0
   },
@@ -1886,7 +1886,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 456,
+    "views": 458,
     "likes": 7,
     "comments": 0
   },
@@ -1944,7 +1944,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 32,
+    "views": 41,
     "likes": 2,
     "comments": 0
   },
@@ -2002,7 +2002,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 40,
+    "views": 34,
     "likes": 0,
     "comments": 0
   },
@@ -2028,6 +2028,35 @@
       "forest",
       "eyes",
       "street_figure",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 4,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-23",
+    "published_at": "2026-12-23T20:13+00:00",
+    "topic": "Qalupalik",
+    "title": "Faint Tapping Beneath the Coastal Ice Tonight #Shorts",
+    "file": "2026-12-23-qalupalik.mp4",
+    "youtube_id": "ac2TMeZJsLk",
+    "voice": "bm_george",
+    "hook_style": "mystery",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 47.9,
+    "hook": "You feel faint rhythmic tapping beneath the coastal sea ice tonight.",
+    "arts": [
+      "snow",
+      "snow",
+      "eyes",
+      "snow",
+      "snow",
+      "eyes",
+      "snow",
+      "snow",
       "kimono"
     ],
     "privacy": "public"
