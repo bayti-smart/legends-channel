@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1091,
+    "views": 1092,
     "likes": 26,
     "comments": 2
   },
@@ -1857,7 +1857,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 314,
+    "views": 315,
     "likes": 7,
     "comments": 0
   },
@@ -1973,7 +1973,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0
   },
@@ -2057,6 +2057,35 @@
       "eyes",
       "snow",
       "snow",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 4,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-24",
+    "published_at": "2026-12-24T02:03+00:00",
+    "topic": "The Mothman",
+    "title": "When Red Eyes Follow Your Car At Night #Shorts",
+    "file": "2026-12-24-the-mothman.mp4",
+    "youtube_id": "EA9HJL1gNV4",
+    "voice": "bm_george",
+    "hook_style": "mystery",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 53.6,
+    "hook": "Your headlights catch two glowing red circles hovering over the empty highway.",
+    "arts": [
+      "eyes",
+      "forest",
+      "street_figure",
+      "street",
+      "forest",
+      "eyes",
+      "street_figure",
+      "eyes",
       "kimono"
     ],
     "privacy": "public"
