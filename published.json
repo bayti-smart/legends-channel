@@ -996,7 +996,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 232,
+    "views": 233,
     "likes": 9,
     "comments": 0
   },
@@ -1180,7 +1180,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 88,
+    "views": 89,
     "likes": 3,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 16,
+    "views": 17,
     "likes": 3,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 93,
+    "views": 94,
     "likes": 3,
     "comments": 0
   },
@@ -1607,7 +1607,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 107,
+    "views": 108,
     "likes": 6,
     "comments": 0
   },
@@ -1704,7 +1704,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 79,
+    "views": 80,
     "likes": 7,
     "comments": 0
   },
@@ -1764,7 +1764,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 17,
+    "views": 18,
     "likes": 4,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 34,
+    "views": 36,
     "likes": 5,
     "comments": 0
   },
@@ -1886,7 +1886,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 458,
+    "views": 463,
     "likes": 7,
     "comments": 0
   },
@@ -1915,7 +1915,7 @@
       "street_figure"
     ],
     "privacy": "public",
-    "views": 26,
+    "views": 27,
     "likes": 5,
     "comments": 0
   },
@@ -2002,8 +2002,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 34,
-    "likes": 0,
+    "views": 36,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -2031,8 +2031,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 4,
-    "likes": 0,
+    "views": 7,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -2060,8 +2060,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 4,
-    "likes": 0,
+    "views": 9,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -2086,6 +2086,35 @@
       "eyes",
       "street_figure",
       "eyes",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 53,
+    "likes": 3,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-24",
+    "published_at": "2026-12-24T20:12+00:00",
+    "topic": "La Ciguapa",
+    "title": "Why You Never Follow Footprints in Mountain Woods #Shorts",
+    "file": "2026-12-24-la-ciguapa.mp4",
+    "youtube_id": "Xtu2Ko9X-xw",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 46.7,
+    "hook": "You follow fresh footprints leading away from your mountain cabin tonight.",
+    "arts": [
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "forest",
+      "eyes",
+      "forest",
       "kimono"
     ],
     "privacy": "public"
