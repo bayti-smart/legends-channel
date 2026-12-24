@@ -268,6 +268,8 @@ def hook_problem(spec, recent):
             return "its first three words match a recent video"
     if len(words) > 16:
         return "the hook is longer than 16 words"
+    if not re.search(r"\byou(r|rself)?\b", first.lower()):
+        return "the hook is not addressed to the viewer in the second person (use 'you')"
     return ""
 
 
@@ -340,13 +342,22 @@ def generate_script(topic, scenes, narrator, sources_text="", perf="", style="qu
             + ("\n\nSOURCE MATERIAL - base every factual claim on this text (or on widely known common knowledge). "
                "Do not invent dates, names, places or numbers that are not here:\n" + sources_text if sources_text else ""))
     feedback, spec = "", None
-    for attempt in range(3):
-        spec = sanitize(extract_json(llm(base + feedback)), narrator)
+    last_error = None
+    for attempt in range(4):
+        try:
+            spec = sanitize(extract_json(llm(base + feedback)), narrator)
+        except Exception as e:                                  # too few scenes / broken JSON: ask again
+            last_error = e
+            print(f"  script rejected ({str(e)[:80]}); retry {attempt + 1}", flush=True)
+            feedback = f"\n\nYour previous answer was unusable ({str(e)[:100]}). Return the complete JSON with exactly {scenes} scenes."
+            continue
         why = hook_problem(spec, avoid_openings)
         if not why:
             return spec
         print(f"  hook rejected ({why}); retry {attempt + 1}", flush=True)
         feedback = f"\n\nYour previous opening was rejected because {why}. Write a completely different opening line."
+    if spec is None:
+        raise last_error
     return spec
 
 
