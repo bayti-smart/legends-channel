@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1092,
+    "views": 1093,
     "likes": 26,
     "comments": 2
   },
@@ -1302,7 +1302,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 147,
+    "views": 148,
     "likes": 6,
     "comments": 0
   },
@@ -1607,7 +1607,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 108,
+    "views": 109,
     "likes": 6,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 36,
+    "views": 39,
     "likes": 5,
     "comments": 0
   },
@@ -2060,7 +2060,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 9,
+    "views": 10,
     "likes": 2,
     "comments": 0
   },
@@ -2089,7 +2089,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 53,
+    "views": 57,
     "likes": 3,
     "comments": 0
   },
@@ -2115,6 +2115,35 @@
       "forest",
       "eyes",
       "forest",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 3,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T02:02+00:00",
+    "topic": "Mary-san's Phone Call",
+    "title": "When a Discarded Doll Calls Your Phone at Midnight #Shorts",
+    "file": "2026-12-25-mary-san-s-phone-call.mp4",
+    "youtube_id": "CCuBVQA8uq4",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 46.1,
+    "hook": "Some say your phone rings from an unknown number at midnight.",
+    "arts": [
+      "school",
+      "corridor",
+      "street_figure",
+      "street",
+      "street_figure",
+      "eyes",
+      "street_figure",
+      "eyes",
       "kimono"
     ],
     "privacy": "public"
