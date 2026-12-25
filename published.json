@@ -1151,7 +1151,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 132,
+    "views": 133,
     "likes": 7,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 17,
+    "views": 19,
     "likes": 3,
     "comments": 0
   },
@@ -1459,7 +1459,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 105,
+    "views": 106,
     "likes": 5,
     "comments": 0
   },
@@ -1640,7 +1640,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 201,
+    "views": 204,
     "likes": 12,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 39,
+    "views": 41,
     "likes": 5,
     "comments": 0
   },
@@ -1886,7 +1886,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 463,
+    "views": 464,
     "likes": 7,
     "comments": 0
   },
@@ -2060,7 +2060,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 10,
+    "views": 9,
     "likes": 2,
     "comments": 0
   },
@@ -2144,6 +2144,35 @@
       "eyes",
       "street_figure",
       "eyes",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 9,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T20:08+00:00",
+    "topic": "Shirime",
+    "title": "When a Stranger Asks You to Wait on a Night Walk #Shorts",
+    "file": "2026-12-25-shirime.mp4",
+    "youtube_id": "mHxdwcz349Y",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 46.7,
+    "hook": "A polite stranger begs you to wait on an empty road.",
+    "arts": [
+      "street_figure",
+      "street",
+      "forest",
+      "street_figure",
+      "street",
+      "eyes",
+      "street",
+      "forest",
       "kimono"
     ],
     "privacy": "public"
