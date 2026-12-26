@@ -996,7 +996,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 233,
+    "views": 234,
     "likes": 9,
     "comments": 0
   },
@@ -1089,7 +1089,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 39,
+    "views": 40,
     "likes": 3,
     "comments": 0
   },
@@ -1364,7 +1364,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 33,
+    "views": 31,
     "likes": 4,
     "comments": 0
   },
@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 94,
+    "views": 95,
     "likes": 3,
     "comments": 0
   },
@@ -1640,7 +1640,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 204,
+    "views": 207,
     "likes": 12,
     "comments": 0
   },
@@ -2173,6 +2173,35 @@
       "eyes",
       "street",
       "forest",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 18,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T01:54+00:00",
+    "topic": "Basan",
+    "title": "Why Is Cold Blue Fire Burning In Your Yard? #Shorts",
+    "file": "2026-12-26-basan.mp4",
+    "youtube_id": "BIMxJwf5tuY",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 55.0,
+    "hook": "Why is a cold spectral flame flickering beside your dying bonfire?",
+    "arts": [
+      "forest",
+      "forest",
+      "forest",
+      "eyes",
+      "forest",
+      "forest",
+      "forest",
+      "eyes",
       "kimono"
     ],
     "privacy": "public"
