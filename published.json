@@ -1027,7 +1027,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 211,
+    "views": 213,
     "likes": 7,
     "comments": 0
   },
@@ -1060,7 +1060,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 90,
+    "views": 91,
     "likes": 6,
     "comments": 0
   },
@@ -1273,7 +1273,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 33,
+    "views": 34,
     "likes": 4,
     "comments": 0
   },
@@ -1333,7 +1333,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 19,
+    "views": 20,
     "likes": 3,
     "comments": 0
   },
@@ -1459,7 +1459,7 @@
       "corridor"
     ],
     "privacy": "public",
-    "views": 106,
+    "views": 108,
     "likes": 5,
     "comments": 0
   },
@@ -1640,7 +1640,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 207,
+    "views": 209,
     "likes": 12,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 41,
+    "views": 44,
     "likes": 5,
     "comments": 0
   },
@@ -2147,7 +2147,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0
   },
@@ -2176,7 +2176,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 18,
+    "views": 20,
     "likes": 1,
     "comments": 0
   },
@@ -2202,6 +2202,35 @@
       "forest",
       "forest",
       "eyes",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 2,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-26",
+    "published_at": "2026-12-26T19:04+00:00",
+    "topic": "Yanari",
+    "title": "Why Your Bedroom Walls Rattle In The Dead Of Night #Shorts",
+    "file": "2026-12-26-yanari.mp4",
+    "youtube_id": "WhFth6G_294",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 56.1,
+    "hook": "You wake up to your bedroom walls violently rattling in the dark.",
+    "arts": [
+      "corridor",
+      "street",
+      "shrine",
+      "eyes",
+      "corridor",
+      "forest",
+      "eyes",
+      "corridor_figure",
       "kimono"
     ],
     "privacy": "public"
