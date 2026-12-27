@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1093,
+    "views": 1097,
     "likes": 26,
     "comments": 2
   },
@@ -1607,7 +1607,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 109,
+    "views": 110,
     "likes": 6,
     "comments": 0
   },
@@ -1704,7 +1704,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 80,
+    "views": 81,
     "likes": 7,
     "comments": 0
   },
@@ -2176,7 +2176,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 20,
+    "views": 21,
     "likes": 1,
     "comments": 0
   },
@@ -2205,8 +2205,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 2,
-    "likes": 0,
+    "views": 6,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -2231,6 +2231,35 @@
       "forest",
       "eyes",
       "corridor_figure",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 13,
+    "likes": 2,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-27",
+    "published_at": "2026-12-27T01:14+00:00",
+    "topic": "Taka-onna",
+    "title": "Why You Must Lock Your Second-Floor Windows #Shorts",
+    "file": "2026-12-27-taka-onna.mp4",
+    "youtube_id": "es_fVpqDqPQ",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 42.7,
+    "hook": "Who is watching through your second-story bedroom window tonight?",
+    "arts": [
+      "street_figure",
+      "street",
+      "street_figure",
+      "shrine",
+      "eyes",
+      "street_figure",
+      "street",
+      "street_figure",
       "kimono"
     ],
     "privacy": "public"
