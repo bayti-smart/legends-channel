@@ -213,7 +213,7 @@ def pick_topic(topics, published):
 
 def refill_topics(topics, published):
     have = [t["topic"] for t in topics["queue"]] + [p["topic"] for p in published]
-    txt = llm("Suggest 10 NEW well-documented urban legends or folklore creatures (mostly Japanese, some from other cultures) for short horror-folklore videos. "
+    txt = llm("Suggest 10 NEW well-documented JAPANESE urban legends, ritual games, internet legends or yokai for short horror videos. Prefer modern, personal ones a viewer could imagine happening to them tonight (rituals like hitori kakurenbo or kokkuri-san, bathroom and school legends, online/2channel legends, train and phone legends). NO European, Slavic, Celtic, American or other non-Japanese folklore. "
                  "Only choose subjects with solid, documented sources; avoid gore, real tragedies and anything about suicide or self-harm. "
                  f"Do NOT repeat any of these: {have}. "
                  'Return ONLY a JSON list: [{"topic": "...", "hint": "one sentence on what is well documented about it"}]')
@@ -318,6 +318,12 @@ def sanitize(spec, narrator):
         out.append(sc)
     if not 6 <= len(out) <= 16:
         raise ValueError(f"script has {len(out)} usable scenes")
+    # variety: never three identical pictures in a row
+    for i in range(2, len(out)):
+        if out[i].get("art") == out[i - 1].get("art") == out[i - 2].get("art"):
+            pool = [a for a in ART_CYCLE if a not in (out[i - 1].get("art"), out[i + 1].get("art") if i + 1 < len(out) else None, "kimono")]
+            if pool:
+                out[i]["art"] = pool[(i * 3 + len(out[i]["text"])) % len(pool)]
     # ending (owner decision 2026-12-01): kimono silhouette + hanko seal, never a direct 'follow/subscribe' request
     for sc in out[:-1]:
         sc.pop("seal", None)

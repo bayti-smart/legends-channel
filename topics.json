@@ -144,7 +144,8 @@
     },
     {
       "topic": "The Púca (Celtic Shapeshifter)",
-      "hint": "Irish folklore featuring a dark shapeshifting phantom that offers midnight rides to travelers."
+      "hint": "Irish folklore featuring a dark shapeshifting phantom that offers midnight rides to travelers.",
+      "status": "rejected"
     },
     {
       "topic": "The Dullahan",
@@ -158,19 +159,23 @@
     },
     {
       "topic": "The Nuckelavee",
-      "hint": "Detailed in 19th-century Orcadian folklore records by Walter Traill Dennison as a dreaded, skinless maritime terror that wilts crops and spreads disease with its breath."
+      "hint": "Detailed in 19th-century Orcadian folklore records by Walter Traill Dennison as a dreaded, skinless maritime terror that wilts crops and spreads disease with its breath.",
+      "status": "rejected"
     },
     {
       "topic": "The Púca",
-      "hint": "Documented across centuries of Irish folklore by scholars like Douglas Hyde as a nocturnal, shapeshifting trickster who takes unwary travelers on wild rides."
+      "hint": "Documented across centuries of Irish folklore by scholars like Douglas Hyde as a nocturnal, shapeshifting trickster who takes unwary travelers on wild rides.",
+      "status": "rejected"
     },
     {
       "topic": "The Draugr (Norse Tomb Guardians)",
-      "hint": "Recorded Scandinavian sagas detailing undead barrow-wights with superhuman strength defending ancient burial mounds."
+      "hint": "Recorded Scandinavian sagas detailing undead barrow-wights with superhuman strength defending ancient burial mounds.",
+      "status": "rejected"
     },
     {
       "topic": "The Jersey Devil",
-      "hint": "Centuries-old American pine-forest legend with recurring documented sightings of a horned bipedal phantom."
+      "hint": "Centuries-old American pine-forest legend with recurring documented sightings of a horned bipedal phantom.",
+      "status": "rejected"
     },
     {
       "topic": "Satori",
@@ -190,7 +195,8 @@
     },
     {
       "topic": "Banshee",
-      "hint": "The well-documented Irish spirit whose solitary wailing outside a window heralds imminent demise in traditional families."
+      "hint": "The well-documented Irish spirit whose solitary wailing outside a window heralds imminent demise in traditional families.",
+      "status": "rejected"
     },
     {
       "topic": "Tsukumogami",
@@ -258,7 +264,8 @@
     },
     {
       "topic": "Kikimora",
-      "hint": "Recorded extensively in Slavic ethnography as a malevolent household spirit dwelling behind the stove who causes sleep paralysis and nocturnal chaos."
+      "hint": "Recorded extensively in Slavic ethnography as a malevolent household spirit dwelling behind the stove who causes sleep paralysis and nocturnal chaos.",
+      "status": "rejected"
     },
     {
       "topic": "Mikoshi-nyudo",
@@ -286,15 +293,18 @@
     },
     {
       "topic": "Qalupalik",
-      "hint": "Documented extensively in Inuit oral folklore as an aquatic being wearing a caribou parka who taps beneath sea ice to lure wandering children away."
+      "hint": "Documented extensively in Inuit oral folklore as an aquatic being wearing a caribou parka who taps beneath sea ice to lure wandering children away.",
+      "status": "rejected"
     },
     {
       "topic": "The Mothman",
-      "hint": "A 1960s American folkloric entity thoroughly chronicled by folklorist John Keel and documented in local Point Pleasant police reports and newspaper archives."
+      "hint": "A 1960s American folkloric entity thoroughly chronicled by folklorist John Keel and documented in local Point Pleasant police reports and newspaper archives.",
+      "status": "rejected"
     },
     {
       "topic": "La Ciguapa",
-      "hint": "A nocturnal figure in Dominican folklore documented in 19th-century literature, known for backwards-facing feet that create misleading tracks in mountain forests."
+      "hint": "A nocturnal figure in Dominican folklore documented in 19th-century literature, known for backwards-facing feet that create misleading tracks in mountain forests.",
+      "status": "rejected"
     },
     {
       "topic": "Mary-san's Phone Call",
@@ -331,11 +341,13 @@
     },
     {
       "topic": "The Flatwoods Monster",
-      "hint": "A thoroughly documented 1952 West Virginia encounter investigated by local authorities and folklorists regarding a towering, cowl-headed figure emitting pungent mist."
+      "hint": "A thoroughly documented 1952 West Virginia encounter investigated by local authorities and folklorists regarding a towering, cowl-headed figure emitting pungent mist.",
+      "status": "rejected"
     },
     {
       "topic": "The Leshy",
-      "hint": "A foundational Slavic woodland spirit extensively documented in nineteenth-century folklore anthologies, renowned for changing height to match the surrounding trees and leading wanderers astray with mimicked voices."
+      "hint": "A foundational Slavic woodland spirit extensively documented in nineteenth-century folklore anthologies, renowned for changing height to match the surrounding trees and leading wanderers astray with mimicked voices.",
+      "status": "rejected"
     }
   ]
 }
