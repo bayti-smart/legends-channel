@@ -1519,7 +1519,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 106,
+    "views": 107,
     "likes": 4,
     "comments": 0
   },
@@ -1607,7 +1607,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 112,
+    "views": 114,
     "likes": 6,
     "comments": 0
   },
@@ -1886,7 +1886,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 464,
+    "views": 465,
     "likes": 7,
     "comments": 0
   },
@@ -2234,7 +2234,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 13,
+    "views": 14,
     "likes": 2,
     "comments": 0
   },
@@ -2289,6 +2289,35 @@
       "forest",
       "eyes",
       "forest",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 3,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-28",
+    "published_at": "2026-12-28T01:59+00:00",
+    "topic": "Tsurara-onna",
+    "title": "Never Invite This Shivering Winter Bride Inside #Shorts",
+    "file": "2026-12-28-tsurara-onna.mp4",
+    "youtube_id": "NT5_rp4XUEE",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 55.4,
+    "hook": "On a freezing winter night, a solitary man looks up at the icicles and makes a wish.",
+    "arts": [
+      "snow",
+      "snow",
+      "eyes",
+      "bathroom_empty",
+      "bathroom",
+      "bathroom_empty",
+      "forest",
+      "street",
       "kimono"
     ],
     "privacy": "public"
