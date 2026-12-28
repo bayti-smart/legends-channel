@@ -1393,7 +1393,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 95,
+    "views": 97,
     "likes": 3,
     "comments": 0
   },
@@ -1671,7 +1671,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 111,
+    "views": 112,
     "likes": 6,
     "comments": 0
   },
@@ -1764,7 +1764,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 19,
+    "views": 20,
     "likes": 4,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 45,
+    "views": 48,
     "likes": 5,
     "comments": 0
   },
@@ -2118,8 +2118,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 3,
-    "likes": 0,
+    "views": 4,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -2148,7 +2148,7 @@
     ],
     "privacy": "public",
     "views": 11,
-    "likes": 0,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -2177,7 +2177,7 @@
     ],
     "privacy": "public",
     "views": 22,
-    "likes": 1,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -2206,7 +2206,7 @@
     ],
     "privacy": "public",
     "views": 5,
-    "likes": 2,
+    "likes": 3,
     "comments": 0
   },
   {
@@ -2263,8 +2263,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 0,
-    "likes": 0,
+    "views": 1,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -2292,8 +2292,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 3,
-    "likes": 0,
+    "views": 5,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -2320,6 +2320,9 @@
       "street",
       "kimono"
     ],
-    "privacy": "public"
+    "privacy": "public",
+    "views": 2,
+    "likes": 1,
+    "comments": 0
   }
 ]

@@ -1,12 +1,20 @@
 {
   "queue": [
     {
+      "topic": "Bloody Mary Ritual",
+      "hint": "Classic Western urban legend involving mirror summoning rituals in dark bathrooms."
+    },
+    {
       "topic": "Toire no Hanako-san ritual rules",
       "hint": "The precise three-knock school bathroom summoning ritual documented in widespread modern Japanese schoolyard folklore."
     },
     {
-      "topic": "Teke Teke",
-      "hint": "A well-documented modern urban legend of a vengeful torso ghost that scuttles along railway tracks."
+      "topic": "Akaname",
+      "hint": "A classic Japanese yokai known for haunting unwashed bathrooms in the dead of night."
+    },
+    {
+      "topic": "Robert the Cursed Doll",
+      "hint": "Well-documented American urban legend of a museum doll that demands polite permission before photography."
     },
     {
       "topic": "Hitori Kakurenbo (playing hide-and-seek alone)",
@@ -29,6 +37,22 @@
       "topic": "Satoru-kun",
       "hint": "An urban legend telephone ritual where a spirit answers questions as it slowly approaches your location.",
       "status": "rejected"
+    },
+    {
+      "topic": "Yuki-onna (the snow woman)",
+      "hint": "Classic yokai of Japanese folklore; documented in Lafcadio Hearn's Kwaidan and regional folktales."
+    },
+    {
+      "topic": "Kappa",
+      "hint": "River yokai of Japanese folklore with a water-filled dish on its head; widely documented."
+    },
+    {
+      "topic": "Bancho Sarayashiki (Okiku)",
+      "hint": "Well-documented Japanese ghost story of Okiku counting broken plates from the bottom of a well."
+    },
+    {
+      "topic": "Teke Teke",
+      "hint": "A well-documented modern urban legend of a vengeful torso ghost that scuttles along railway tracks."
     },
     {
       "topic": "Gozu (Cow Head)",
@@ -71,28 +95,12 @@
       "hint": "Classical Japanese folklore about magical shapeshifters setting deceptive illusions for nighttime wanderers."
     },
     {
-      "topic": "Akaname",
-      "hint": "A classic Japanese yokai known for haunting unwashed bathrooms in the dead of night."
-    },
-    {
-      "topic": "Yuki-onna (the snow woman)",
-      "hint": "Classic yokai of Japanese folklore; documented in Lafcadio Hearn's Kwaidan and regional folktales."
-    },
-    {
-      "topic": "Kappa",
-      "hint": "River yokai of Japanese folklore with a water-filled dish on its head; widely documented."
-    },
-    {
       "topic": "Kiyohime",
       "hint": "A well-known Japanese folklore tale of a woman whose passion turned her into a fire-breathing dragon."
     },
     {
       "topic": "Baku",
       "hint": "A chimerical spirit with roots in Chinese and Japanese folklore recorded in historical texts like the *Wakan Sansai Zue*, traditionally summoned to swallow nightmares but feared for consuming hopes if left unsatisfied."
-    },
-    {
-      "topic": "Bake-kujira",
-      "hint": "Originating from coastal Shimane prefecture folklore, this ghostly skeletal whale appears on rainy nights accompanied by eerie flocks of seabirds."
     },
     {
       "topic": "Tengu (The Mountain Watcher)",
@@ -103,24 +111,8 @@
       "hint": "Yokai with no face; famous story recorded by Lafcadio Hearn in Kwaidan."
     },
     {
-      "topic": "Bake-kujira (Ghost Whale)",
-      "hint": "The skeletal phantom whale appearing off the coast accompanied by strange birds and bringing famine to coastal villages."
-    },
-    {
       "topic": "Tsuchigumo (Earth Spider)",
       "hint": "Ancient Japanese monstrous cavern-dwelling spider clan documented in historical chronicles like the Kojiki and Heike Monogatari."
-    },
-    {
-      "topic": "Yotsuya Kaidan (Oiwa)",
-      "hint": "Japan's most famous traditional ghost story involving betrayal and a vengeful disfigured spirit."
-    },
-    {
-      "topic": "Aoandon (The Blue Lantern Ghost)",
-      "hint": "Documented in Toriyama Sekien's 1779 compendium, this spirit is said to materialize once the final candle is extinguished during the Edo-period parlor game of telling one hundred ghost stories."
-    },
-    {
-      "topic": "Kurote",
-      "hint": "Documented in the 1677 ghost story anthology Shokoku Hyakumonogatari as a spectral black, hairy hand that reaches out in total darkness."
     },
     {
       "topic": "Rokurokubi (the long-necked woman)",
@@ -133,6 +125,70 @@
     {
       "topic": "Mokumokuren (Eyes in the Screen)",
       "hint": "Originating in Toriyama Sekien's 1781 yokai scroll, this non-violent haunting manifests as countless staring eyes opening within the holes of neglected paper sliding doors."
+    },
+    {
+      "topic": "Satori",
+      "hint": "The mind-reading mountain ape yokai that speaks a person's inner thoughts aloud before they can utter them."
+    },
+    {
+      "topic": "Jorogumo (the spider woman)",
+      "hint": "Yokai in Edo-period texts, a spider that takes the form of a woman."
+    },
+    {
+      "topic": "Gashadokuro (the giant skeleton)",
+      "hint": "Giant skeleton yokai from Edo-period art, notably Utagawa Kuniyoshi's print."
+    },
+    {
+      "topic": "Kasha",
+      "hint": "Documented in Buddhist lore and Edo-period kaidan collections such as the *Shokoku Hyakumonogatari* as a fiery feline yokai descending from storm clouds during funeral services."
+    },
+    {
+      "topic": "Mikoshi-nyudo",
+      "hint": "An Edo-period encounter yokai that rapidly grows taller the longer you look at it, defeated only by looking down and chanting that you have seen through its trick."
+    },
+    {
+      "topic": "Mary-san's Phone Call",
+      "hint": "A widely documented Japanese urban legend recorded since the 1980s about a discarded doll that repeatedly calls its owner from increasingly closer distances."
+    },
+    {
+      "topic": "Shirime",
+      "hint": "Documented in Yosa Buson's 18th-century Buson Yokai Emaki, this bizarre traveler-spooking entity is renowned for revealing a luminous eye on its backside."
+    },
+    {
+      "topic": "Taka-onna",
+      "hint": "Illustrated by Toriyama Sekien in the 18th century as a jealous female spirit capable of stretching her torso to peer through second-story windows."
+    },
+    {
+      "topic": "Tsurara-onna",
+      "hint": "A classic Tohoku winter folklore spirit born from hanging icicles, documented across regional Japanese oral story collections as a woman who vanishes upon approaching hearths."
+    },
+    {
+      "topic": "La Llorona",
+      "hint": "Famous Latin American folklore of the weeping woman searching for children along dark riverbanks."
+    },
+    {
+      "topic": "Kitsune-bi and Nine-Tailed Fox",
+      "hint": "Popular East Asian folklore surrounding shape-shifting fox spirits and phantom lanterns."
+    },
+    {
+      "topic": "Bake-kujira",
+      "hint": "Originating from coastal Shimane prefecture folklore, this ghostly skeletal whale appears on rainy nights accompanied by eerie flocks of seabirds."
+    },
+    {
+      "topic": "Bake-kujira (Ghost Whale)",
+      "hint": "The skeletal phantom whale appearing off the coast accompanied by strange birds and bringing famine to coastal villages."
+    },
+    {
+      "topic": "Yotsuya Kaidan (Oiwa)",
+      "hint": "Japan's most famous traditional ghost story involving betrayal and a vengeful disfigured spirit."
+    },
+    {
+      "topic": "Aoandon (The Blue Lantern Ghost)",
+      "hint": "Documented in Toriyama Sekien's 1779 compendium, this spirit is said to materialize once the final candle is extinguished during the Edo-period parlor game of telling one hundred ghost stories."
+    },
+    {
+      "topic": "Kurote",
+      "hint": "Documented in the 1677 ghost story anthology Shokoku Hyakumonogatari as a spectral black, hairy hand that reaches out in total darkness."
     },
     {
       "topic": "Kisaragi Station",
@@ -176,22 +232,6 @@
       "topic": "The Jersey Devil",
       "hint": "Centuries-old American pine-forest legend with recurring documented sightings of a horned bipedal phantom.",
       "status": "rejected"
-    },
-    {
-      "topic": "Satori",
-      "hint": "The mind-reading mountain ape yokai that speaks a person's inner thoughts aloud before they can utter them."
-    },
-    {
-      "topic": "Jorogumo (the spider woman)",
-      "hint": "Yokai in Edo-period texts, a spider that takes the form of a woman."
-    },
-    {
-      "topic": "Gashadokuro (the giant skeleton)",
-      "hint": "Giant skeleton yokai from Edo-period art, notably Utagawa Kuniyoshi's print."
-    },
-    {
-      "topic": "Kasha",
-      "hint": "Documented in Buddhist lore and Edo-period kaidan collections such as the *Shokoku Hyakumonogatari* as a fiery feline yokai descending from storm clouds during funeral services."
     },
     {
       "topic": "Banshee",
@@ -268,10 +308,6 @@
       "status": "rejected"
     },
     {
-      "topic": "Mikoshi-nyudo",
-      "hint": "An Edo-period encounter yokai that rapidly grows taller the longer you look at it, defeated only by looking down and chanting that you have seen through its trick."
-    },
-    {
       "topic": "Tenome",
       "hint": "Documented in the 1677 kaidan collection Shokoku Hyakumonogatari as an eyeless creature that navigates by eyes embedded in the palms of its hands."
     },
@@ -307,17 +343,9 @@
       "status": "rejected"
     },
     {
-      "topic": "Mary-san's Phone Call",
-      "hint": "A widely documented Japanese urban legend recorded since the 1980s about a discarded doll that repeatedly calls its owner from increasingly closer distances."
-    },
-    {
       "topic": "Oiteke-bori",
       "hint": "One of the famous Edo-period Seven Wonders of Honjo, documented in classic kaidan texts as a disembodied voice demanding fishermen leave their catch behind.",
       "status": "rejected"
-    },
-    {
-      "topic": "Shirime",
-      "hint": "Documented in Yosa Buson's 18th-century Buson Yokai Emaki, this bizarre traveler-spooking entity is renowned for revealing a luminous eye on its backside."
     },
     {
       "topic": "Basan",
@@ -328,16 +356,8 @@
       "hint": "Documented in Toriyama Sekien's 1776 Gazu Hyakki Yagyo as tiny impish spirits bearing mallets that cause the sudden nocturnal creaking and rattling of wooden houses."
     },
     {
-      "topic": "Taka-onna",
-      "hint": "Illustrated by Toriyama Sekien in the 18th century as a jealous female spirit capable of stretching her torso to peer through second-story windows."
-    },
-    {
       "topic": "Aosagibi",
       "hint": "Documented in Edo-period natural history texts and Sekien's compendiums as an aged night heron whose feathers glow with an eerie, pale blue luminescence."
-    },
-    {
-      "topic": "Tsurara-onna",
-      "hint": "A classic Tohoku winter folklore spirit born from hanging icicles, documented across regional Japanese oral story collections as a woman who vanishes upon approaching hearths."
     },
     {
       "topic": "The Flatwoods Monster",
