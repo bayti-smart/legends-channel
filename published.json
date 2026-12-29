@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1099,
+    "views": 1100,
     "likes": 26,
     "comments": 2
   },
@@ -1488,7 +1488,7 @@
       "eyes"
     ],
     "privacy": "public",
-    "views": 103,
+    "views": 104,
     "likes": 4,
     "comments": 0
   },
@@ -1519,7 +1519,7 @@
       "bathroom"
     ],
     "privacy": "public",
-    "views": 107,
+    "views": 108,
     "likes": 4,
     "comments": 0
   },
@@ -1671,7 +1671,7 @@
       "snow"
     ],
     "privacy": "public",
-    "views": 113,
+    "views": 115,
     "likes": 6,
     "comments": 0
   },
@@ -2089,7 +2089,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 57,
+    "views": 58,
     "likes": 3,
     "comments": 0
   },
@@ -2292,7 +2292,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 7,
+    "views": 9,
     "likes": 1,
     "comments": 0
   },
@@ -2321,8 +2321,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 2,
-    "likes": 1,
+    "views": 3,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -2376,6 +2376,35 @@
       "street",
       "eyes",
       "mask",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 4,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-29",
+    "published_at": "2026-12-29T21:27+00:00",
+    "topic": "Bancho Sarayashiki (Okiku)",
+    "title": "When You Hear Dishes Counting in the Dark #Shorts",
+    "file": "2026-12-29-bancho-sarayashiki-okiku.mp4",
+    "youtube_id": "YR4ZDoNbneY",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 42.1,
+    "hook": "You hear cold porcelain clinking downstairs in the dark.",
+    "arts": [
+      "shrine",
+      "shrine",
+      "girl",
+      "street_figure",
+      "shrine",
+      "shrine",
+      "eyes",
+      "shrine",
       "kimono"
     ],
     "privacy": "public"
