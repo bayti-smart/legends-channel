@@ -1211,7 +1211,7 @@
       "school"
     ],
     "privacy": "public",
-    "views": 1098,
+    "views": 1099,
     "likes": 26,
     "comments": 2
   },
@@ -1240,7 +1240,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 63,
+    "views": 64,
     "likes": 5,
     "comments": 0
   },
@@ -2292,7 +2292,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 6,
+    "views": 7,
     "likes": 1,
     "comments": 0
   },
@@ -2347,6 +2347,35 @@
       "eyes",
       "stall",
       "corridor_figure",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 3,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-29",
+    "published_at": "2026-12-29T04:19+00:00",
+    "topic": "Robert the Cursed Doll",
+    "title": "Why You Must Ask Permission Before Taking This Photo #Shorts",
+    "file": "2026-12-29-robert-the-cursed-doll.mp4",
+    "youtube_id": "59QCE5sznFA",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 57.4,
+    "hook": "You step quietly toward an antique glass case in a shadowy Florida museum.",
+    "arts": [
+      "eyes",
+      "corridor",
+      "corridor_figure",
+      "eyes",
+      "street_figure",
+      "street",
+      "eyes",
+      "mask",
       "kimono"
     ],
     "privacy": "public"
