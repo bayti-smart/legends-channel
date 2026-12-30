@@ -1578,7 +1578,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 13,
+    "views": 14,
     "likes": 3,
     "comments": 0
   },
@@ -1607,7 +1607,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 115,
+    "views": 116,
     "likes": 6,
     "comments": 0
   },
@@ -2147,7 +2147,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 11,
+    "views": 13,
     "likes": 2,
     "comments": 0
   },
@@ -2176,7 +2176,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 22,
+    "views": 23,
     "likes": 3,
     "comments": 0
   },
@@ -2205,7 +2205,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 5,
+    "views": 9,
     "likes": 4,
     "comments": 0
   },
@@ -2234,7 +2234,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 14,
+    "views": 15,
     "likes": 2,
     "comments": 0
   },
@@ -2292,7 +2292,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 9,
+    "views": 10,
     "likes": 2,
     "comments": 0
   },
@@ -2321,7 +2321,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 4,
+    "views": 5,
     "likes": 3,
     "comments": 0
   },
@@ -2350,8 +2350,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 3,
-    "likes": 1,
+    "views": 6,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -2379,8 +2379,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 4,
-    "likes": 1,
+    "views": 7,
+    "likes": 2,
     "comments": 0
   },
   {
@@ -2408,8 +2408,8 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 12,
-    "likes": 0,
+    "views": 21,
+    "likes": 1,
     "comments": 0
   },
   {
@@ -2434,6 +2434,35 @@
       "street_figure",
       "eyes",
       "forest",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 4,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-30",
+    "published_at": "2026-12-30T21:02+00:00",
+    "topic": "Kitsune-bi and Nine-Tailed Fox",
+    "title": "Why You Must Never Follow Strange Blue Lanterns #Shorts",
+    "file": "2026-12-30-kitsune-bi-and-nine-tailed-fox.mp4",
+    "youtube_id": "xLYcK7haVMw",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 54.0,
+    "hook": "You spot flickering blue lanterns drifting along your darkened road tonight.",
+    "arts": [
+      "street_figure",
+      "forest",
+      "shrine",
+      "forest",
+      "eyes",
+      "street_figure",
+      "eyes",
+      "shrine",
       "kimono"
     ],
     "privacy": "public"
