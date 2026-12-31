@@ -1915,7 +1915,7 @@
       "street_figure"
     ],
     "privacy": "public",
-    "views": 27,
+    "views": 29,
     "likes": 5,
     "comments": 0
   },
@@ -2463,6 +2463,35 @@
       "street_figure",
       "eyes",
       "shrine",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-31",
+    "published_at": "2026-12-31T02:20+00:00",
+    "topic": "Daruma-san (The Bath Game)",
+    "title": "Why You Must Never Turn Around In The Shower #Shorts",
+    "file": "2026-12-31-daruma-san-the-bath-game.mp4",
+    "youtube_id": "Ri1aWt7wPeA",
+    "voice": "bm_george",
+    "hook_style": "warning",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 66.0,
+    "hook": "Some say an eerie ritual begins in absolute darkness, eyes closed beneath running water.",
+    "arts": [
+      "bathroom_empty",
+      "bathroom",
+      "stall",
+      "corridor",
+      "corridor_figure",
+      "street",
+      "street_figure",
+      "eyes",
       "kimono"
     ],
     "privacy": "public"
