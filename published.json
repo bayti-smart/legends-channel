@@ -1578,7 +1578,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 14,
+    "views": 15,
     "likes": 3,
     "comments": 0
   },
@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 54,
+    "views": 56,
     "likes": 5,
     "comments": 0
   },
@@ -2234,7 +2234,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 15,
+    "views": 18,
     "likes": 2,
     "comments": 0
   },
@@ -2263,7 +2263,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 2,
+    "views": 3,
     "likes": 2,
     "comments": 0
   },
@@ -2292,7 +2292,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 10,
+    "views": 11,
     "likes": 2,
     "comments": 0
   },
@@ -2321,7 +2321,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 5,
+    "views": 6,
     "likes": 3,
     "comments": 0
   },
@@ -2466,7 +2466,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0
   },
@@ -2492,6 +2492,35 @@
       "street",
       "street_figure",
       "eyes",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 11,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2026-12-31",
+    "published_at": "2026-12-31T21:08+00:00",
+    "topic": "Sukima-onna (The Woman in the Gap)",
+    "title": "Why You Should Never Check the Gap Beside Your Bed #Shorts",
+    "file": "2026-12-31-sukima-onna-the-woman-in-the-gap.mp4",
+    "youtube_id": "e6ca_dxL8nY",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 48.2,
+    "hook": "Why is someone peering through the gap beside your bed?",
+    "arts": [
+      "eyes",
+      "girl",
+      "girl",
+      "eyes",
+      "girl",
+      "street_figure",
+      "eyes",
+      "girl",
       "kimono"
     ],
     "privacy": "public"
