@@ -1426,7 +1426,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 175,
+    "views": 177,
     "likes": 13,
     "comments": 0
   },
@@ -1704,7 +1704,7 @@
       "forest"
     ],
     "privacy": "public",
-    "views": 81,
+    "views": 82,
     "likes": 7,
     "comments": 0
   },
@@ -1826,7 +1826,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 77,
+    "views": 81,
     "likes": 5,
     "comments": 0
   },
@@ -1857,7 +1857,7 @@
       "street"
     ],
     "privacy": "public",
-    "views": 315,
+    "views": 317,
     "likes": 7,
     "comments": 0
   },
@@ -1915,7 +1915,7 @@
       "street_figure"
     ],
     "privacy": "public",
-    "views": 29,
+    "views": 31,
     "likes": 5,
     "comments": 0
   },
@@ -2495,7 +2495,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 11,
+    "views": 14,
     "likes": 1,
     "comments": 0
   },
@@ -2550,6 +2550,35 @@
       "girl",
       "eyes",
       "eyes",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 52,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2027-01-01",
+    "published_at": "2027-01-01T21:29+00:00",
+    "topic": "Hikiko-san",
+    "title": "Who Is Dragging Behind You on the Street Tonight? #Shorts",
+    "file": "2027-01-01-hikiko-san.mp4",
+    "youtube_id": "hVHIU6zApnc",
+    "voice": "bm_george",
+    "hook_style": "question",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 50.1,
+    "hook": "Who is dragging something heavy behind you on this empty street?",
+    "arts": [
+      "street",
+      "street_figure",
+      "girl",
+      "school",
+      "corridor_figure",
+      "corridor",
+      "eyes",
+      "shrine",
       "kimono"
     ],
     "privacy": "public"
