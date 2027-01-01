@@ -2523,6 +2523,35 @@
       "girl",
       "kimono"
     ],
+    "privacy": "public",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "date": "2027-01-01",
+    "published_at": "2027-01-01T02:17+00:00",
+    "topic": "Yosumi (The Four Corners Ritual Game)",
+    "title": "Why You Should Never Play The Four Corners Game #Shorts",
+    "file": "2027-01-01-yosumi-the-four-corners-ritual-game.mp4",
+    "youtube_id": "-u45Sh2AkRI",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 61.6,
+    "hook": "In quiet urban legends, some say four friends might gather in the dark corners of a room.",
+    "arts": [
+      "eyes",
+      "girl",
+      "eyes",
+      "girl",
+      "eyes",
+      "girl",
+      "eyes",
+      "eyes",
+      "kimono"
+    ],
     "privacy": "public"
   }
 ]
