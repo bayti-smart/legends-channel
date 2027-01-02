@@ -1797,7 +1797,7 @@
       "shrine"
     ],
     "privacy": "public",
-    "views": 56,
+    "views": 59,
     "likes": 5,
     "comments": 0
   },
@@ -2553,7 +2553,7 @@
       "kimono"
     ],
     "privacy": "public",
-    "views": 52,
+    "views": 58,
     "likes": 1,
     "comments": 0
   },
@@ -2579,6 +2579,35 @@
       "corridor",
       "eyes",
       "shrine",
+      "kimono"
+    ],
+    "privacy": "public",
+    "views": 1,
+    "likes": 1,
+    "comments": 0
+  },
+  {
+    "date": "2027-01-02",
+    "published_at": "2027-01-02T02:28+00:00",
+    "topic": "Kotoribako",
+    "title": "Opening This Japanese Puzzle Box Unleashes a Curse #Shorts",
+    "file": "2027-01-02-kotoribako.mp4",
+    "youtube_id": "rtSZzpTOOFc",
+    "voice": "bm_george",
+    "hook_style": "claim",
+    "length": "short",
+    "scenes": 9,
+    "duration_s": 58.1,
+    "hook": "You find an intricate wooden puzzle box hidden beneath your floorboards.",
+    "arts": [
+      "school",
+      "forest",
+      "shrine",
+      "forest",
+      "street",
+      "eyes",
+      "forest",
+      "street_figure",
       "kimono"
     ],
     "privacy": "public"
